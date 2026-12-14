@@ -1,0 +1,44 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Secrets & Local Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.lawide-master.key
+backend-rs/.lawide-master.key
+
+# External cloned data repositories (fetched via ./start.sh / git clone)
+/data/
+
+# Legacy Python backend (kept locally as reference only)
+/backend/
+
+# Rust build artifacts
+backend-rs/target/
+**/target/
+
+# Frontend dependencies & build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# Databases / caches / scratch
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+tmp/
+scratch/

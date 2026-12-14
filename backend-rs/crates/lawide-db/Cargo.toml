@@ -1,0 +1,29 @@
+[package]
+name = "lawide-db"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+lawide-models = { workspace = true }
+lawide-parser = { workspace = true }
+lawide-git = { workspace = true }
+sqlx = { workspace = true }
+rusqlite = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+csv = { workspace = true }
+rayon = { workspace = true }
+parking_lot = { workspace = true }
+unicode-normalization = { workspace = true }
+regex = { workspace = true }
+futures = { workspace = true }
+lru = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

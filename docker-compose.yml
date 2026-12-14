@@ -1,0 +1,53 @@
+# Japan Law IDE Viewer — Docker Compose (PostgreSQL 17 + PGroonga)
+#
+# Default host port is 5433 (bound to 127.0.0.1) so it never conflicts with
+# a local Homebrew/system PostgreSQL instance running on 5432.
+# Override with: POSTGRES_PORT=5432 docker compose up -d postgres
+#
+# Security note: The default POSTGRES_PASSWORD (`lawide`) is strictly for local
+# 127.0.0.1 development. Set a strong POSTGRES_PASSWORD in `.env` (and matching
+# DATABASE_URL) before exposing PostgreSQL beyond loopback.
+
+services:
+  postgres:
+    # Pinned by immutable manifest digest (PostgreSQL 17 + PGroonga 4.1.1, multi-arch arm64/amd64).
+    image: groonga/pgroonga:latest-debian-17@sha256:1aae2fdd16056eee95d72ac0508b291da86f3fffd31b4d09418f93c86bd80ab8
+    container_name: lawide-postgres
+    restart: unless-stopped
+    shm_size: 512mb
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-lawide}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-lawide}
+      POSTGRES_DB: ${POSTGRES_DB:-lawide}
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C"
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - lawide_pgdata:/var/lib/postgresql/data
+      - ./db/migrations/001_init.sql:/docker-entrypoint-initdb.d/001_init.sql:ro
+      - ./db/migrations/002_auth_ux_projects.sql:/docker-entrypoint-initdb.d/002_auth_ux_projects.sql:ro
+      - ./db/migrations/003_security_hardening.sql:/docker-entrypoint-initdb.d/003_security_hardening.sql:ro
+    command:
+      - "postgres"
+      - "-c"
+      - "shared_buffers=512MB"
+      - "-c"
+      - "work_mem=32MB"
+      - "-c"
+      - "maintenance_work_mem=256MB"
+      - "-c"
+      - "effective_cache_size=1536MB"
+      - "-c"
+      - "max_wal_size=2GB"
+      - "-c"
+      - "checkpoint_completion_target=0.9"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-lawide} -d ${POSTGRES_DB:-lawide}"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+
+volumes:
+  lawide_pgdata:
+    name: lawide_pgdata

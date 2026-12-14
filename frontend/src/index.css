@@ -1,0 +1,567 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans JP Variable", "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
+
+:root,
+[data-theme="dark"] {
+  --bg-canvas: #0d1117;
+  --bg-surface: #161b22;
+  --bg-elevated: #1c2128;
+  --bg-hover: #21262d;
+  --bg-active: #262c36;
+  --bg-gutter: #0f141b;
+  --bg-input: #0d1117;
+
+  --border-subtle: #21262d;
+  --border-default: #30363d;
+  --border-strong: #484f58;
+
+  --text-primary: #e6edf3;
+  --text-secondary: #9aa4b2;
+  --text-muted: #6e7681;
+
+  --accent-primary: #58a6ff;
+  --accent-ref: #58a6ff;
+  --accent-ref-bg: rgba(88, 166, 255, 0.11);
+  --accent-ref-unresolved: #8b949e;
+
+  --accent-def: #e3b341;
+  --accent-def-bg: rgba(227, 179, 65, 0.11);
+
+  --accent-mishiko: #bc8cff;
+  --accent-mishiko-bg: rgba(188, 140, 255, 0.13);
+  --accent-mishiko-border: rgba(188, 140, 255, 0.38);
+
+  --accent-timetravel: #f0883e;
+  --accent-timetravel-bg: rgba(240, 136, 62, 0.14);
+  --accent-timetravel-border: rgba(240, 136, 62, 0.4);
+
+  --accent-case: #f2b749;
+  --accent-case-bg: rgba(242, 183, 73, 0.12);
+  --accent-case-border: rgba(242, 183, 73, 0.38);
+
+  --accent-highcourt: #58a6ff;
+  --accent-highcourt-bg: rgba(88, 166, 255, 0.12);
+  --accent-highcourt-border: rgba(88, 166, 255, 0.36);
+
+  --accent-junyo: #2dd4bf;
+  --accent-junyo-bg: rgba(45, 212, 191, 0.11);
+  --accent-junyo-border: rgba(45, 212, 191, 0.36);
+
+  --accent-ai: #a78bfa;
+  --accent-ai-bg: rgba(167, 139, 250, 0.14);
+  --accent-ai-border: rgba(167, 139, 250, 0.4);
+
+  --accent-bilingual: #38bdf8;
+  --accent-bilingual-bg: rgba(56, 189, 248, 0.12);
+  --accent-bilingual-border: rgba(56, 189, 248, 0.38);
+  --junyo-del-bg: rgba(248, 81, 73, 0.17);
+  --junyo-del-text: #ff9492;
+  --junyo-ins-bg: rgba(45, 212, 191, 0.22);
+  --junyo-ins-text: #5eead4;
+
+  --diff-add-bg: rgba(46, 160, 67, 0.14);
+  --diff-add-word: rgba(46, 160, 67, 0.4);
+  --diff-add-text: #3fb950;
+  --diff-del-bg: rgba(248, 81, 73, 0.14);
+  --diff-del-word: rgba(248, 81, 73, 0.4);
+  --diff-del-text: #f85149;
+
+  --paren-1: #79c0ff;
+  --paren-2: #d2a8ff;
+  --paren-3: #f2cc60;
+  --paren-4: #56d364;
+
+  --line-highlight: rgba(88, 166, 255, 0.1);
+  --line-highlight-border: #58a6ff;
+
+  --note-amber: #f2b749;
+  --note-amber-bg: rgba(242, 183, 73, 0.11);
+  --note-amber-border: rgba(242, 183, 73, 0.45);
+
+  --note-sky: #58a6ff;
+  --note-sky-bg: rgba(88, 166, 255, 0.11);
+  --note-sky-border: rgba(88, 166, 255, 0.45);
+
+  --note-emerald: #3fb950;
+  --note-emerald-bg: rgba(63, 185, 80, 0.11);
+  --note-emerald-border: rgba(63, 185, 80, 0.45);
+
+  --note-rose: #f87171;
+  --note-rose-bg: rgba(248, 113, 113, 0.11);
+  --note-rose-border: rgba(248, 113, 113, 0.45);
+
+  --note-violet: #bc8cff;
+  --note-violet-bg: rgba(188, 140, 255, 0.12);
+  --note-violet-border: rgba(188, 140, 255, 0.45);
+
+  --shadow-popover: 0 16px 40px rgba(1, 4, 9, 0.72), 0 0 0 1px #30363d;
+  --shadow-modal: 0 24px 64px rgba(1, 4, 9, 0.8), 0 0 0 1px #38414b;
+  --accent-legal-term: #34d399;
+  --accent-legal-term-bg: rgba(52, 211, 153, 0.11);
+  --reader-font-size: 15px;
+  --reader-line-height: 1.88;
+  --reader-max-width: 82ch;
+  --reader-font-family: "Noto Sans JP Variable", "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg-canvas: #fcfbf7;
+  --bg-surface: #f4f1ea;
+  --bg-elevated: #ffffff;
+  --bg-hover: #ebe7dd;
+  --bg-active: #e2ddd0;
+  --bg-gutter: #f7f5ef;
+  --bg-input: #ffffff;
+
+  --border-subtle: #e7e3d9;
+  --border-default: #d6d0c4;
+  --border-strong: #b6afa0;
+
+  --text-primary: #1a1f26;
+  --text-secondary: #4a5562;
+  --text-muted: #78716c;
+
+  --accent-primary: #0969da;
+  --accent-ref: #0969da;
+  --accent-ref-bg: rgba(9, 105, 218, 0.08);
+  --accent-ref-unresolved: #6e7781;
+
+  --accent-def: #9a6700;
+  --accent-def-bg: rgba(154, 103, 0, 0.09);
+
+  --accent-mishiko: #7c3aed;
+  --accent-mishiko-bg: rgba(124, 58, 237, 0.09);
+  --accent-mishiko-border: rgba(124, 58, 237, 0.34);
+
+  --accent-timetravel: #c2410c;
+  --accent-timetravel-bg: rgba(194, 65, 12, 0.09);
+  --accent-timetravel-border: rgba(194, 65, 12, 0.35);
+
+  --accent-case: #b45309;
+  --accent-case-bg: rgba(180, 83, 9, 0.09);
+  --accent-case-border: rgba(180, 83, 9, 0.32);
+
+  --accent-highcourt: #0369a1;
+  --accent-highcourt-bg: rgba(3, 105, 161, 0.09);
+  --accent-highcourt-border: rgba(3, 105, 161, 0.3);
+
+  --accent-junyo: #0f766e;
+  --accent-junyo-bg: rgba(15, 118, 110, 0.08);
+  --accent-junyo-border: rgba(15, 118, 110, 0.32);
+
+  --accent-ai: #6d28d9;
+  --accent-ai-bg: rgba(109, 40, 217, 0.09);
+  --accent-ai-border: rgba(109, 40, 217, 0.34);
+
+  --accent-bilingual: #0284c7;
+  --accent-bilingual-bg: rgba(2, 132, 199, 0.09);
+  --accent-bilingual-border: rgba(2, 132, 199, 0.34);
+  --junyo-del-bg: rgba(207, 34, 46, 0.11);
+  --junyo-del-text: #b91c1c;
+  --junyo-ins-bg: rgba(15, 118, 110, 0.16);
+  --junyo-ins-text: #0f766e;
+
+  --diff-add-bg: rgba(46, 160, 67, 0.11);
+  --diff-add-word: rgba(46, 160, 67, 0.28);
+  --diff-add-text: #1a7f37;
+  --diff-del-bg: rgba(207, 34, 46, 0.1);
+  --diff-del-word: rgba(207, 34, 46, 0.26);
+  --diff-del-text: #cf222e;
+
+  --paren-1: #0969da;
+  --paren-2: #7c3aed;
+  --paren-3: #9a6700;
+  --paren-4: #1a7f37;
+
+  --line-highlight: rgba(9, 105, 218, 0.08);
+  --line-highlight-border: #0969da;
+
+  --note-amber: #b45309;
+  --note-amber-bg: rgba(217, 119, 6, 0.1);
+  --note-amber-border: rgba(180, 83, 9, 0.42);
+
+  --note-sky: #0369a1;
+  --note-sky-bg: rgba(3, 105, 161, 0.09);
+  --note-sky-border: rgba(3, 105, 161, 0.38);
+
+  --note-emerald: #15803d;
+  --note-emerald-bg: rgba(21, 128, 61, 0.09);
+  --note-emerald-border: rgba(21, 128, 61, 0.38);
+
+  --note-rose: #be123c;
+  --note-rose-bg: rgba(190, 18, 60, 0.09);
+  --note-rose-border: rgba(190, 18, 60, 0.38);
+
+  --note-violet: #7c3aed;
+  --note-violet-bg: rgba(124, 58, 237, 0.09);
+  --note-violet-border: rgba(124, 58, 237, 0.38);
+
+  --shadow-popover: 0 12px 32px rgba(20, 24, 31, 0.16), 0 0 0 1px #d6d0c4;
+  --shadow-modal: 0 24px 64px rgba(20, 24, 31, 0.24), 0 0 0 1px #c8c1b3;
+  --accent-legal-term: #0d9488;
+  --accent-legal-term-bg: rgba(13, 148, 136, 0.09);
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: "Noto Sans JP Variable", "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono-ide {
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", "Monaco", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.legal-prose {
+  font-family: "Noto Sans JP Variable", "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
+  line-height: 1.88;
+  letter-spacing: 0.015em;
+  word-break: break-word;
+}
+
+.legal-prose-en {
+  font-family: "Iowan Old Style", "Palatino Linotype", "Georgia", "Times New Roman", "Noto Sans JP Variable", serif;
+  line-height: 1.76;
+  letter-spacing: 0.005em;
+  word-break: break-word;
+}
+
+mark.glossary-mark {
+  background-color: color-mix(in srgb, var(--accent-def) 22%, transparent);
+  color: var(--text-primary);
+  border-bottom: 1.5px solid var(--accent-def);
+  border-radius: 2px;
+  padding: 0 2px;
+  transition: background-color 140ms ease, box-shadow 140ms ease;
+}
+
+mark.glossary-mark-active {
+  background-color: color-mix(in srgb, var(--accent-def) 42%, transparent);
+  color: var(--text-primary);
+  border-bottom: 2px solid var(--accent-def);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent-def) 55%, transparent);
+  border-radius: 3px;
+  padding: 0 3px;
+  font-weight: 600;
+}
+
+/* Custom sleek IDE scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-default);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-strong);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Statutory span styling */
+.span-ref {
+  color: var(--accent-ref);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent-ref) 55%, transparent);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  border-radius: 3px;
+  padding: 0 1px;
+  cursor: pointer;
+  transition: background-color 120ms ease, text-decoration-color 120ms ease;
+}
+
+.span-ref:hover {
+  background-color: var(--accent-ref-bg);
+  text-decoration-color: var(--accent-ref);
+}
+
+.span-ref-unresolved {
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-decoration-style: dashed;
+  text-decoration-color: var(--accent-ref-unresolved);
+  text-underline-offset: 3px;
+  cursor: help;
+}
+
+.span-def {
+  color: var(--accent-def);
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: color-mix(in srgb, var(--accent-def) 70%, transparent);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+  border-radius: 3px;
+  padding: 0 1px;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+.span-def:hover {
+  background-color: var(--accent-def-bg);
+}
+
+/* Parentheses dim / rainbow / collapse */
+.paren-dim {
+  opacity: 0.45;
+  transition: opacity 160ms ease;
+}
+
+.paren-dim:hover {
+  opacity: 1;
+}
+
+.paren-rainbow-1 {
+  color: color-mix(in srgb, var(--paren-1) 82%, var(--text-primary));
+}
+
+.paren-rainbow-2 {
+  color: color-mix(in srgb, var(--paren-2) 82%, var(--text-primary));
+}
+
+.paren-rainbow-3 {
+  color: color-mix(in srgb, var(--paren-3) 82%, var(--text-primary));
+}
+
+.paren-rainbow-4 {
+  color: color-mix(in srgb, var(--paren-4) 82%, var(--text-primary));
+}
+
+.paren-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 0.78em;
+  line-height: 1.3;
+  padding: 0 6px;
+  margin: 0 2px;
+  border-radius: 4px;
+  background-color: var(--bg-hover);
+  border: 1px solid var(--border-default);
+  color: var(--text-secondary);
+  cursor: pointer;
+  vertical-align: baseline;
+  transition: all 120ms ease;
+}
+
+.paren-chip:hover {
+  background-color: var(--bg-active);
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
+}
+
+/* Search highlight marks */
+mark.search-mark,
+.search-snippet mark {
+  background-color: color-mix(in srgb, var(--accent-def) 28%, transparent);
+  color: var(--text-primary);
+  border-radius: 2px;
+  padding: 0 2px;
+  font-weight: 600;
+}
+
+mark.case-find-mark {
+  background-color: color-mix(in srgb, var(--accent-case) 30%, transparent);
+  color: var(--text-primary);
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+mark.case-find-mark-active {
+  background-color: var(--accent-case);
+  color: #0d1117;
+  border-radius: 2px;
+  padding: 0 2px;
+  font-weight: 600;
+}
+
+/* Diff segment highlights */
+.diff-seg-del {
+  background-color: var(--diff-del-word);
+  border-radius: 2px;
+  text-decoration: line-through;
+  text-decoration-color: color-mix(in srgb, var(--diff-del-text) 65%, transparent);
+}
+
+.diff-seg-add {
+  background-color: var(--diff-add-word);
+  border-radius: 2px;
+}
+
+/* Junyo substitution highlight segments */
+.junyo-seg-del {
+  background-color: var(--junyo-del-bg);
+  color: var(--junyo-del-text);
+  border-radius: 3px;
+  padding: 0 3px;
+  margin-right: 2px;
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: color-mix(in srgb, var(--junyo-del-text) 75%, transparent);
+}
+
+.junyo-seg-ins {
+  background-color: var(--junyo-ins-bg);
+  color: var(--junyo-ins-text);
+  border-radius: 3px;
+  padding: 0 4px;
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent-junyo) 35%, transparent);
+}
+
+/* Resize handle */
+.resize-handle {
+  width: 4px;
+  cursor: col-resize;
+  background: transparent;
+  transition: background-color 150ms ease;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 10;
+}
+
+.resize-handle:hover,
+.resize-handle.dragging {
+  background-color: var(--accent-primary);
+}
+
+.resize-handle-v {
+  height: 4px;
+  cursor: row-resize;
+  background: transparent;
+  transition: background-color 150ms ease;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 10;
+}
+
+.resize-handle-v:hover,
+.resize-handle-v.dragging {
+  background-color: var(--accent-primary);
+}
+
+/* Wave 5: Reader UX Typography, Legal Terms Guide, Okurigana & Furigana */
+.legal-prose-reader {
+  font-family: var(--reader-font-family);
+  font-size: var(--reader-font-size);
+  line-height: var(--reader-line-height);
+  max-width: var(--reader-max-width);
+  letter-spacing: 0.015em;
+  word-break: break-word;
+}
+
+.legal-prose-reader-heading {
+  font-family: var(--reader-font-family);
+  font-size: calc(var(--reader-font-size) + 1.5px);
+  line-height: 1.55;
+  max-width: var(--reader-max-width);
+  letter-spacing: 0.01em;
+  word-break: break-word;
+}
+
+.span-legal-term {
+  border-bottom: 1.5px dotted color-mix(in srgb, var(--accent-legal-term) 68%, transparent);
+  border-radius: 2px;
+  padding-bottom: 1px;
+  cursor: help;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.span-legal-term:hover {
+  background-color: var(--accent-legal-term-bg);
+  border-bottom-color: var(--accent-legal-term);
+}
+
+.okurigana-hint {
+  font-size: 0.86em;
+  color: var(--accent-junyo);
+  opacity: 0.78;
+  font-weight: 500;
+  margin: 0 0.5px;
+}
+
+ruby.legal-ruby {
+  ruby-align: center;
+  ruby-position: over;
+}
+
+ruby.legal-ruby rt {
+  font-size: 0.56em;
+  font-weight: 500;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+  user-select: none;
+}
+
+/* Subtle architectural grid for Auth Screen */
+.auth-architectural-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--border-subtle) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--border-subtle) 55%, transparent) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Print stylesheet: clean legal paper printout without IDE chrome */
+@media print {
+  html,
+  body,
+  #root {
+    height: auto !important;
+    width: auto !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+
+  header,
+  footer,
+  aside,
+  .no-print,
+  .resize-handle,
+  .resize-handle-v {
+    display: none !important;
+  }
+
+  main {
+    display: block !important;
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  .legal-prose-reader,
+  .legal-prose-reader-heading,
+  .legal-prose {
+    color: #111827 !important;
+    max-width: 100% !important;
+  }
+}

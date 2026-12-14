@@ -1,0 +1,21 @@
+[package]
+name = "lawide-parser"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+lawide-models = { workspace = true }
+regex = { workspace = true }
+aho-corasick = { workspace = true }
+similar = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+parking_lot = { workspace = true }
+lru = { workspace = true }
+rayon = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

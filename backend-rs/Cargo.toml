@@ -1,0 +1,74 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/lawide-models",
+    "crates/lawide-parser",
+    "crates/lawide-git",
+    "crates/lawide-db",
+    "crates/lawide-ai",
+    "crates/lawide-auth",
+    "crates/lawide-server",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+# Internal workspace crates
+lawide-models = { path = "crates/lawide-models" }
+lawide-parser = { path = "crates/lawide-parser" }
+lawide-git = { path = "crates/lawide-git" }
+lawide-db = { path = "crates/lawide-db" }
+lawide-ai = { path = "crates/lawide-ai" }
+lawide-auth = { path = "crates/lawide-auth" }
+
+# Shared external dependencies
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+tokio-stream = "0.1"
+axum = { version = "0.8", features = ["macros"] }
+axum-extra = { version = "0.10", features = ["cookie"] }
+tower = "0.5"
+tower-http = { version = "0.6", features = ["cors", "fs", "trace", "compression-gzip"] }
+sqlx = { version = "0.9", default-features = false, features = ["runtime-tokio", "tls-rustls", "postgres", "json", "chrono", "migrate"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "stream"] }
+regex = "1"
+aho-corasick = "1"
+similar = "2"
+rayon = "1"
+lru = "0.19"
+parking_lot = "0.12"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+thiserror = "2"
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+csv = "1"
+url = "2"
+urlencoding = "2"
+rusqlite = { version = "0.43", features = ["bundled"] }
+futures = "0.3"
+unicode-normalization = "0.1"
+tempfile = "3"
+
+# Wave 5 Auth, Crypto, TOTP & WebAuthn dependencies
+argon2 = "0.5"
+rand = "0.8"
+sha2 = "0.10"
+hmac = "0.12"
+sha1 = "0.10"
+aes-gcm = "0.10"
+base64 = "0.22"
+hex = "0.4"
+data-encoding = "2"
+qrcode = { version = "0.14", default-features = false, features = ["svg"] }
+webauthn-rs = { version = "0.5", features = ["danger-allow-state-serialisation"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

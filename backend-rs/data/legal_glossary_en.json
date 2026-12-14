@@ -1,0 +1,2739 @@
+{
+  "metadata": {
+    "source": "MOJ Standard Legal Terms Dictionary (法令用語日英標準対訳辞書) & Japanese Law Translation (JLT) Curated Corpus",
+    "glossary_count": 307,
+    "law_titles_count": 55,
+    "translations_count": 31
+  },
+  "glossary": [
+    {
+      "ja": "準用する",
+      "en": "apply mutatis mutandis",
+      "reading": "じゅんようする",
+      "category": "法制執務",
+      "note": "他規定を必要な読替えの上で適用する表現"
+    },
+    {
+      "ja": "読み替える",
+      "en": "replace (the term ... with ...)",
+      "reading": "よみかえる",
+      "category": "法制執務",
+      "note": "準用・適用時の字句読替え規定"
+    },
+    {
+      "ja": "ただし",
+      "en": "provided, however, that",
+      "reading": "ただし",
+      "category": "法制執務",
+      "note": "本文に対する例外・制限を導くただし書"
+    },
+    {
+      "ja": "この限りでない",
+      "en": "this does not apply",
+      "reading": "このかぎりでない",
+      "category": "法制執務",
+      "note": "ただし書の結語として原則規定の適用除外を示す"
+    },
+    {
+      "ja": "みなす",
+      "en": "deem",
+      "reading": "みなす",
+      "category": "法制執務",
+      "note": "反証を許さず法的効果を確定させる擬制表現"
+    },
+    {
+      "ja": "推定する",
+      "en": "presume",
+      "reading": "すいていする",
+      "category": "法制執務",
+      "note": "反証があれば覆される法的推定"
+    },
+    {
+      "ja": "政令で定める",
+      "en": "prescribed by Cabinet Order",
+      "reading": "せいれいでさだめる",
+      "category": "法制執務",
+      "note": "内閣の制定する政令への委任表現"
+    },
+    {
+      "ja": "厚生労働省令で定める",
+      "en": "prescribed by Order of the Ministry of Health, Labour and Welfare",
+      "reading": "こうせいろうどうしょうれいでさだめる",
+      "category": "法制執務",
+      "note": "厚生労働省令への委任"
+    },
+    {
+      "ja": "個人情報保護委員会規則で定める",
+      "en": "prescribed by Rules of the Personal Information Protection Commission",
+      "reading": "こじんじょうほうほごいいんかいきそくでさだめる",
+      "category": "法制執務",
+      "note": "個人情報保護委員会規則への委任"
+    },
+    {
+      "ja": "主務大臣",
+      "en": "competent minister",
+      "reading": "しゅむだいじん",
+      "category": "法制執務",
+      "note": "当該事項を所管する大臣"
+    },
+    {
+      "ja": "主務省令",
+      "en": "order of the competent ministry",
+      "reading": "しゅむしょうれい",
+      "category": "法制執務",
+      "note": "主務大臣が発する省令"
+    },
+    {
+      "ja": "附則",
+      "en": "Supplementary Provisions",
+      "reading": "ふそく",
+      "category": "法制執務",
+      "note": "施行期日・経過措置等を定める法令末尾の規定"
+    },
+    {
+      "ja": "別表",
+      "en": "Appended Table",
+      "reading": "べっぴょう",
+      "category": "法制執務",
+      "note": "法令末尾に付される表"
+    },
+    {
+      "ja": "施行",
+      "en": "enforcement / coming into effect",
+      "reading": "しこう",
+      "category": "法制執務",
+      "note": "法令の効力が現実に発生する時点"
+    },
+    {
+      "ja": "公布",
+      "en": "promulgation",
+      "reading": "こうふ",
+      "category": "法制執務",
+      "note": "成立した法令を官報等で国民に周知する行為"
+    },
+    {
+      "ja": "改正",
+      "en": "amendment / revision",
+      "reading": "かいせい",
+      "category": "法制執務",
+      "note": "現行法令の内容を変更すること"
+    },
+    {
+      "ja": "廃止",
+      "en": "repeal / abolition",
+      "reading": "はいし",
+      "category": "法制執務",
+      "note": "法令の効力を将来に向かって消滅させること"
+    },
+    {
+      "ja": "適用する",
+      "en": "apply",
+      "reading": "てきようする",
+      "category": "法制執務",
+      "note": "規定をそのまま対象に当てはめること"
+    },
+    {
+      "ja": "適用しない",
+      "en": "do not apply / exempt from application",
+      "reading": "てきようしない",
+      "category": "法制執務",
+      "note": "適用除外を示す表現"
+    },
+    {
+      "ja": "除くほか",
+      "en": "except for / excluding",
+      "reading": "のぞくほか",
+      "category": "法制執務",
+      "note": "例外を除外した残余を示す"
+    },
+    {
+      "ja": "かかわらず",
+      "en": "notwithstanding",
+      "reading": "かかわらず",
+      "category": "法制執務",
+      "note": "他規定の効力を排除して本規定を優先させる表現"
+    },
+    {
+      "ja": "前項",
+      "en": "the preceding paragraph",
+      "reading": "ぜんこう",
+      "category": "法制執務",
+      "note": "直前の項を指す相対参照"
+    },
+    {
+      "ja": "次項",
+      "en": "the following paragraph",
+      "reading": "じこう",
+      "category": "法制執務",
+      "note": "直後の項を指す相対参照"
+    },
+    {
+      "ja": "前各項",
+      "en": "each of the preceding paragraphs",
+      "reading": "ぜんかくこう",
+      "category": "法制執務",
+      "note": "当該条の先行する全ての項"
+    },
+    {
+      "ja": "前二項",
+      "en": "the preceding two paragraphs",
+      "reading": "ぜんにこう",
+      "category": "法制執務",
+      "note": "直前の2つの項"
+    },
+    {
+      "ja": "前三項",
+      "en": "the preceding three paragraphs",
+      "reading": "ぜんさんこう",
+      "category": "法制執務",
+      "note": "直前の3つの項"
+    },
+    {
+      "ja": "同項",
+      "en": "the same paragraph",
+      "reading": "どうこう",
+      "category": "法制執務",
+      "note": "直前に引用した同一の項"
+    },
+    {
+      "ja": "同条",
+      "en": "the same Article",
+      "reading": "どうじょう",
+      "category": "法制執務",
+      "note": "直前に引用した同一の条"
+    },
+    {
+      "ja": "前条",
+      "en": "the preceding Article",
+      "reading": "ぜんじょう",
+      "category": "法制執務",
+      "note": "直前の条"
+    },
+    {
+      "ja": "次条",
+      "en": "the following Article",
+      "reading": "じじょう",
+      "category": "法制執務",
+      "note": "直後の条"
+    },
+    {
+      "ja": "各号",
+      "en": "each item / the following items",
+      "reading": "かくごう",
+      "category": "法制執務",
+      "note": "条項内に列挙される号"
+    },
+    {
+      "ja": "次に掲げる",
+      "en": "the following",
+      "reading": "つぎにかかげる",
+      "category": "法制執務",
+      "note": "後続の列挙事項を導入する表現"
+    },
+    {
+      "ja": "例による",
+      "en": "be governed by the same rules as",
+      "reading": "れいによる",
+      "category": "法制執務",
+      "note": "他の制度・手続を包括的に借りる表現"
+    },
+    {
+      "ja": "妨げない",
+      "en": "does not preclude / does not prevent",
+      "reading": "さまたげない",
+      "category": "法制執務",
+      "note": "別の権利行使や措置を許容する表現"
+    },
+    {
+      "ja": "要しない",
+      "en": "is not required to",
+      "reading": "ようしない",
+      "category": "法制執務",
+      "note": "義務や手続を免除する表現"
+    },
+    {
+      "ja": "直ちに",
+      "en": "immediately",
+      "reading": "ただちに",
+      "category": "法制執務",
+      "note": "時間的即時性が最も強い表現（遅滞なく・速やかにより厳格）"
+    },
+    {
+      "ja": "速やかに",
+      "en": "promptly",
+      "reading": "すみやかに",
+      "category": "法制執務",
+      "note": "訓示的色彩を含む迅速性の要求"
+    },
+    {
+      "ja": "遅滞なく",
+      "en": "without delay",
+      "reading": "ちたいなく",
+      "category": "法制執務",
+      "note": "正当・合理的な理由があれば遅滞が許容される即時性"
+    },
+    {
+      "ja": "あらかじめ",
+      "en": "in advance / beforehand",
+      "reading": "あらかじめ",
+      "category": "法制執務",
+      "note": "行為の前に事前に行う要件"
+    },
+    {
+      "ja": "やむを得ない",
+      "en": "unavoidable / compelling",
+      "reading": "やむをえない",
+      "category": "法制執務",
+      "note": "客観的に回避困難な事由"
+    },
+    {
+      "ja": "相当の",
+      "en": "reasonable / due",
+      "reading": "そうとうの",
+      "category": "法制執務",
+      "note": "社会通念上妥当な程度"
+    },
+    {
+      "ja": "正当な",
+      "en": "justifiable / legitimate",
+      "reading": "せいとうな",
+      "category": "法制執務",
+      "note": "法的に是認される理由・範囲"
+    },
+    {
+      "ja": "不当に",
+      "en": "unreasonably / unjustly",
+      "reading": "ふとうに",
+      "category": "法制執務",
+      "note": "合理性を欠き著しく妥当でない態様"
+    },
+    {
+      "ja": "著しく",
+      "en": "significantly / materially",
+      "reading": "いちじるしく",
+      "category": "法制執務",
+      "note": "通常の程度を大幅に超えること"
+    },
+    {
+      "ja": "おそれがある",
+      "en": "is likely to / there is a risk of",
+      "reading": "おそれがある",
+      "category": "法制執務",
+      "note": "結果発生の相当程度の蓋然性"
+    },
+    {
+      "ja": "限度において",
+      "en": "to the extent necessary / within the limit of",
+      "reading": "げんどにおいて",
+      "category": "法制執務",
+      "note": "許容範囲の上限を画する表現"
+    },
+    {
+      "ja": "場合において",
+      "en": "in the case where / when",
+      "reading": "ばあいにおいて",
+      "category": "法制執務",
+      "note": "仮定的条件を導入する表現"
+    },
+    {
+      "ja": "以下同じ",
+      "en": "the same applies hereinafter",
+      "reading": "いかおなじ",
+      "category": "法制執務",
+      "note": "略称・定義を以降の規定にも及ぼす表現"
+    },
+    {
+      "ja": "並びに",
+      "en": "and (major conjunction)",
+      "reading": "ならびに",
+      "category": "法制執務",
+      "note": "併合的接続詞の大きい方の連結（及びの上位）"
+    },
+    {
+      "ja": "及び",
+      "en": "and",
+      "reading": "および",
+      "category": "法制執務",
+      "note": "併合的接続詞"
+    },
+    {
+      "ja": "若しくは",
+      "en": "or (minor disjunction)",
+      "reading": "もしくは",
+      "category": "法制執務",
+      "note": "選択的接続詞の小さい方の連結（又はの下位）"
+    },
+    {
+      "ja": "又は",
+      "en": "or (major disjunction)",
+      "reading": "または",
+      "category": "法制執務",
+      "note": "選択的接続詞"
+    },
+    {
+      "ja": "その他の",
+      "en": "and other (inclusive)",
+      "reading": "そのたの",
+      "category": "法制執務",
+      "note": "前の語句が後の語句の例示であることを示す"
+    },
+    {
+      "ja": "その他",
+      "en": "or other (parallel)",
+      "reading": "そのた",
+      "category": "法制執務",
+      "note": "前後の語句を並列的に結ぶ"
+    },
+    {
+      "ja": "同様とする",
+      "en": "the same applies",
+      "reading": "どうようとする",
+      "category": "法制執務",
+      "note": "前段と同一の法的効果を与える表現"
+    },
+    {
+      "ja": "起算して",
+      "en": "reckoned from / counting from",
+      "reading": "きさんして",
+      "category": "法制執務",
+      "note": "期間の計算開始点を示す"
+    },
+    {
+      "ja": "照らし",
+      "en": "in light of",
+      "reading": "てらし",
+      "category": "法制執務",
+      "note": "判断基準として考慮する表現"
+    },
+    {
+      "ja": "努めなければならない",
+      "en": "must endeavor to",
+      "reading": "つとめなければならない",
+      "category": "法制執務",
+      "note": "努力義務を課す表現"
+    },
+    {
+      "ja": "しなければならない",
+      "en": "must / shall",
+      "reading": "しなければならない",
+      "category": "法制執務",
+      "note": "法的義務を課す表現"
+    },
+    {
+      "ja": "してはならない",
+      "en": "must not / shall not",
+      "reading": "してはならない",
+      "category": "法制執務",
+      "note": "禁止義務を課す表現"
+    },
+    {
+      "ja": "日本国民",
+      "en": "the Japanese people",
+      "reading": "にほんこくみん",
+      "category": "憲法・公法",
+      "note": "日本国憲法における主権の主体"
+    },
+    {
+      "ja": "主権",
+      "en": "sovereign power / sovereignty",
+      "reading": "しゅけん",
+      "category": "憲法・公法",
+      "note": "国家の統治権の最終決定権"
+    },
+    {
+      "ja": "象徴",
+      "en": "symbol",
+      "reading": "しょうちょう",
+      "category": "憲法・公法",
+      "note": "憲法1条における天皇の地位"
+    },
+    {
+      "ja": "公共の福祉",
+      "en": "public welfare",
+      "reading": "こうきょうのふくし",
+      "category": "憲法・公法",
+      "note": "基本的人権相互の矛盾・衝突を調整する実質的公平の原理"
+    },
+    {
+      "ja": "法の下に平等",
+      "en": "equal under the law",
+      "reading": "ほうのもとにびょうどう",
+      "category": "憲法・公法",
+      "note": "憲法14条の平等原則"
+    },
+    {
+      "ja": "表現の自由",
+      "en": "freedom of expression",
+      "reading": "ひょうげんのじゆう",
+      "category": "憲法・公法",
+      "note": "集会・結社・言論・出版等一切の表現の自由（憲法21条）"
+    },
+    {
+      "ja": "検閲",
+      "en": "censorship",
+      "reading": "けんえつ",
+      "category": "憲法・公法",
+      "note": "行政権による発表前の網羅的一般的な内容審査・禁止（絶対的禁止）"
+    },
+    {
+      "ja": "通信の秘密",
+      "en": "secrecy of any means of communication",
+      "reading": "つうしんのひみつ",
+      "category": "憲法・公法",
+      "note": "憲法21条2項後段の保障"
+    },
+    {
+      "ja": "財産権",
+      "en": "right to own or to hold property / property rights",
+      "reading": "ざいさんけん",
+      "category": "憲法・公法",
+      "note": "憲法29条が保障する財産的利益"
+    },
+    {
+      "ja": "正当な補償",
+      "en": "just compensation",
+      "reading": "せいとうなほしょう",
+      "category": "憲法・公法",
+      "note": "私有財産の公用収用に伴う憲法29条3項の補償"
+    },
+    {
+      "ja": "勤労の権利",
+      "en": "right to work",
+      "reading": "きんろうのけんり",
+      "category": "憲法・公法",
+      "note": "憲法27条1項の社会権"
+    },
+    {
+      "ja": "団結する権利",
+      "en": "right of workers to organize",
+      "reading": "だんけつするけんり",
+      "category": "憲法・公法",
+      "note": "労働三権の一つ（憲法28条）"
+    },
+    {
+      "ja": "団体交渉",
+      "en": "collective bargaining",
+      "reading": "だんたいこうしょう",
+      "category": "憲法・公法",
+      "note": "労働組合と使用者との交渉（憲法28条）"
+    },
+    {
+      "ja": "団体行動",
+      "en": "collective action",
+      "reading": "だんたいこうどう",
+      "category": "憲法・公法",
+      "note": "争議行為その他の労働者の団体行動（憲法28条）"
+    },
+    {
+      "ja": "社会福祉",
+      "en": "social welfare",
+      "reading": "しゃかいふくし",
+      "category": "憲法・公法",
+      "note": "憲法25条2項の国の努力義務対象"
+    },
+    {
+      "ja": "社会保障",
+      "en": "social security",
+      "reading": "しゃかいほしょう",
+      "category": "憲法・公法",
+      "note": "憲法25条2項の生存権保障制度"
+    },
+    {
+      "ja": "公衆衛生",
+      "en": "public health",
+      "reading": "こうしゅうえいせい",
+      "category": "憲法・公法",
+      "note": "国民の健康保持・疾病予防"
+    },
+    {
+      "ja": "交戦権",
+      "en": "right of belligerency",
+      "reading": "こうせんけん",
+      "category": "憲法・公法",
+      "note": "国際法上交戦国に認められる権利（憲法9条2項で否認）"
+    },
+    {
+      "ja": "国権",
+      "en": "sovereign right of the nation",
+      "reading": "こっけん",
+      "category": "憲法・公法",
+      "note": "国家の統治権力"
+    },
+    {
+      "ja": "法律の定める手続",
+      "en": "procedure established by law",
+      "reading": "ほうりつのさだめるてつづき",
+      "category": "憲法・公法",
+      "note": "適正手続の保障（憲法31条、due process）"
+    },
+    {
+      "ja": "刑罰",
+      "en": "criminal penalty / punishment",
+      "reading": "けいばつ",
+      "category": "憲法・公法",
+      "note": "犯罪に対する国家的制裁"
+    },
+    {
+      "ja": "行政官庁",
+      "en": "administrative authority / administrative agency",
+      "reading": "ぎょうせいかんちょう",
+      "category": "憲法・公法",
+      "note": "行政主体の意思を決定・表示する機関"
+    },
+    {
+      "ja": "行政機関",
+      "en": "administrative organ",
+      "reading": "ぎょうせいきかん",
+      "category": "憲法・公法",
+      "note": "国の行政事務を担当する機関"
+    },
+    {
+      "ja": "地方公共団体",
+      "en": "local government / local public entity",
+      "reading": "ちほうこうきょうだんたい",
+      "category": "憲法・公法",
+      "note": "都道府県・市町村等"
+    },
+    {
+      "ja": "独立行政法人",
+      "en": "incorporated administrative agency",
+      "reading": "どくりつぎょうせいほうじん",
+      "category": "憲法・公法",
+      "note": "国から独立した法人格を持つ公共事務実施機関"
+    },
+    {
+      "ja": "法令",
+      "en": "laws and regulations",
+      "reading": "ほうれい",
+      "category": "憲法・公法",
+      "note": "法律及び命令（政令・省令等）の総称"
+    },
+    {
+      "ja": "条例",
+      "en": "municipal ordinance / prefectural ordinance",
+      "reading": "じょうれい",
+      "category": "憲法・公法",
+      "note": "地方公共団体の議会が制定する自主法"
+    },
+    {
+      "ja": "処分",
+      "en": "disposition / administrative action",
+      "reading": "しょぶん",
+      "category": "憲法・公法",
+      "note": "行政庁の公権力の行使に当たる行為"
+    },
+    {
+      "ja": "届出",
+      "en": "notification / filing",
+      "reading": "とどけで",
+      "category": "憲法・公法",
+      "note": "行政庁に対し一定の事項を通知する行為"
+    },
+    {
+      "ja": "許可",
+      "en": "permission / license",
+      "reading": "きょか",
+      "category": "憲法・公法",
+      "note": "一般的禁止を特定の場合に解除する行政行為"
+    },
+    {
+      "ja": "認可",
+      "en": "approval / authorization",
+      "reading": "にんか",
+      "category": "憲法・公法",
+      "note": "第三者の法律行為を補充して効力を完成させる行為"
+    },
+    {
+      "ja": "免許",
+      "en": "license",
+      "reading": "めんきょ",
+      "category": "憲法・公法",
+      "note": "特定の資格・権利を付与する行政行為"
+    },
+    {
+      "ja": "登録",
+      "en": "registration",
+      "reading": "とうろく",
+      "category": "憲法・公法",
+      "note": "公簿に一定の事実・法律関係を記載すること"
+    },
+    {
+      "ja": "指針",
+      "en": "guidelines",
+      "reading": "ししん",
+      "category": "憲法・公法",
+      "note": "行政機関が示す運用・行動の基準"
+    },
+    {
+      "ja": "助言",
+      "en": "advice",
+      "reading": "じょげん",
+      "category": "憲法・公法",
+      "note": "非権力的な行政指導の一形態"
+    },
+    {
+      "ja": "指導",
+      "en": "guidance",
+      "reading": "しどう",
+      "category": "憲法・公法",
+      "note": "行政指導として行う是正・改善の促し"
+    },
+    {
+      "ja": "勧告",
+      "en": "recommendation",
+      "reading": "かんこく",
+      "category": "憲法・公法",
+      "note": "特定の措置をとるよう求める非権力的行為"
+    },
+    {
+      "ja": "命令",
+      "en": "order / directive",
+      "reading": "めいれい",
+      "category": "憲法・公法",
+      "note": "法的義務を課す行政処分又は行政立法"
+    },
+    {
+      "ja": "公表",
+      "en": "public announcement / publication",
+      "reading": "こうひょう",
+      "category": "憲法・公法",
+      "note": "広く一般公衆に知らせること"
+    },
+    {
+      "ja": "立入検査",
+      "en": "on-site inspection",
+      "reading": "たちいりけんさ",
+      "category": "憲法・公法",
+      "note": "行政職員が事業所等に立ち入って行う検査"
+    },
+    {
+      "ja": "過料",
+      "en": "civil fine / administrative monetary penalty",
+      "reading": "かりょう",
+      "category": "憲法・公法",
+      "note": "秩序罰等として科される非刑罰的金銭制裁"
+    },
+    {
+      "ja": "罰金",
+      "en": "fine",
+      "reading": "ばっきん",
+      "category": "憲法・公法",
+      "note": "財産刑としての刑罰"
+    },
+    {
+      "ja": "懲役",
+      "en": "imprisonment with work",
+      "reading": "ちょうえき",
+      "category": "憲法・公法",
+      "note": "自由刑の一種（拘禁刑へ統合）"
+    },
+    {
+      "ja": "拘禁刑",
+      "en": "imprisonment",
+      "reading": "こうきんけい",
+      "category": "憲法・公法",
+      "note": "懲役と禁錮を一本化した自由刑"
+    },
+    {
+      "ja": "私権",
+      "en": "private rights",
+      "reading": "しけん",
+      "category": "民法・債権",
+      "note": "私法上の権利（民法1条1項）"
+    },
+    {
+      "ja": "信義",
+      "en": "good faith",
+      "reading": "しんぎ",
+      "category": "民法・債権",
+      "note": "信義誠実の原則（民法1条2項）"
+    },
+    {
+      "ja": "権利の濫用",
+      "en": "abuse of rights",
+      "reading": "けんりのらんよう",
+      "category": "民法・債権",
+      "note": "外形上権利行使だが社会的に許容されない行為（民法1条3項）"
+    },
+    {
+      "ja": "公の秩序",
+      "en": "public policy / public order",
+      "reading": "おおやけのちつじょ",
+      "category": "民法・債権",
+      "note": "公序良俗の前段（民法90条）"
+    },
+    {
+      "ja": "善良の風俗",
+      "en": "good morals",
+      "reading": "ぜんりょうのふうぞく",
+      "category": "民法・債権",
+      "note": "公序良俗の後段（民法90条）"
+    },
+    {
+      "ja": "法律行為",
+      "en": "juridical act",
+      "reading": "ほうりつこうい",
+      "category": "民法・債権",
+      "note": "意思表示を要素としその内容通りの法的効果を生じる行為"
+    },
+    {
+      "ja": "無効",
+      "en": "void",
+      "reading": "むこう",
+      "category": "民法・債権",
+      "note": "当初から法律行為の効力が生じないこと"
+    },
+    {
+      "ja": "取消し",
+      "en": "rescission / revocation",
+      "reading": "とりけし",
+      "category": "民法・債権",
+      "note": "一応有効な行為を遡及的に無効とすること"
+    },
+    {
+      "ja": "意思表示",
+      "en": "manifestation of intention",
+      "reading": "いしひょうじ",
+      "category": "民法・債権",
+      "note": "一定の法的効果の発生を欲する意思を外部に表示する行為"
+    },
+    {
+      "ja": "詐欺",
+      "en": "fraud",
+      "reading": "さぎ",
+      "category": "民法・債権",
+      "note": "相手方を欺いて錯誤に陥らせる違法行為"
+    },
+    {
+      "ja": "強迫",
+      "en": "duress",
+      "reading": "きょうはく",
+      "category": "民法・債権",
+      "note": "害悪を告知して畏怖させる行為"
+    },
+    {
+      "ja": "錯誤",
+      "en": "mistake",
+      "reading": "さくご",
+      "category": "民法・債権",
+      "note": "内心の意思と表示の不一致・動機の誤認"
+    },
+    {
+      "ja": "代理",
+      "en": "agency",
+      "reading": "だいり",
+      "category": "民法・債権",
+      "note": "代理人が本人のために行った行為の効果が本人に帰属する制度"
+    },
+    {
+      "ja": "時効",
+      "en": "prescription",
+      "reading": "じこう",
+      "category": "民法・債権",
+      "note": "一定の事実状態の継続により権利の取得・消滅を生じる制度"
+    },
+    {
+      "ja": "消滅時効",
+      "en": "extinctive prescription",
+      "reading": "しょうめつじこう",
+      "category": "民法・債権",
+      "note": "権利不行使の継続による権利消滅"
+    },
+    {
+      "ja": "取得時効",
+      "en": "acquisitive prescription",
+      "reading": "しゅとくじこう",
+      "category": "民法・債権",
+      "note": "占有の継続による権利取得"
+    },
+    {
+      "ja": "所有権",
+      "en": "ownership",
+      "reading": "しょゆうけん",
+      "category": "民法・債権",
+      "note": "物を全面的に支配する物権"
+    },
+    {
+      "ja": "占有権",
+      "en": "possessory right",
+      "reading": "せんゆうけん",
+      "category": "民法・債権",
+      "note": "物の事実的支配を保護する物権"
+    },
+    {
+      "ja": "抵当権",
+      "en": "mortgage",
+      "reading": "ていとうけん",
+      "category": "民法・債権",
+      "note": "占有を移さずに優先弁済を受ける約定担保物権"
+    },
+    {
+      "ja": "債権",
+      "en": "claim / right to demand performance",
+      "reading": "さいけん",
+      "category": "民法・債権",
+      "note": "特定人に対し一定の行為を請求する権利"
+    },
+    {
+      "ja": "債務",
+      "en": "obligation / debt",
+      "reading": "さいむ",
+      "category": "民法・債権",
+      "note": "特定人に対し一定の行為をなすべき法的義務"
+    },
+    {
+      "ja": "債権者",
+      "en": "obligee / creditor",
+      "reading": "さいけんしゃ",
+      "category": "民法・債権",
+      "note": "債権を有する当事者"
+    },
+    {
+      "ja": "債務者",
+      "en": "obligor / debtor",
+      "reading": "さいむしゃ",
+      "category": "民法・債権",
+      "note": "債務を負う当事者"
+    },
+    {
+      "ja": "債務の本旨",
+      "en": "true intent and purpose of the obligation",
+      "reading": "さいむのほんし",
+      "category": "民法・債権",
+      "note": "契約趣旨・信義則に照らし債務者が履行すべき内容"
+    },
+    {
+      "ja": "履行",
+      "en": "performance",
+      "reading": "りこう",
+      "category": "民法・債権",
+      "note": "債務の内容を実現する行為"
+    },
+    {
+      "ja": "債務不履行",
+      "en": "default / non-performance of an obligation",
+      "reading": "さいむふりこう",
+      "category": "民法・債権",
+      "note": "債務の本旨に従った履行をしないこと（民法415条）"
+    },
+    {
+      "ja": "履行不能",
+      "en": "impossibility of performance",
+      "reading": "りこうふのう",
+      "category": "民法・債権",
+      "note": "社会通念上履行が不可能となった状態"
+    },
+    {
+      "ja": "履行遅滞",
+      "en": "delay in performance",
+      "reading": "りこうちたい",
+      "category": "民法・債権",
+      "note": "履行期を過ぎても履行しないこと"
+    },
+    {
+      "ja": "損害賠償",
+      "en": "compensation for loss or damage / damages",
+      "reading": "そんがいばいしょう",
+      "category": "民法・債権",
+      "note": "生じた損害を金銭等で填補すること"
+    },
+    {
+      "ja": "解除",
+      "en": "cancellation / termination",
+      "reading": "かいじょ",
+      "category": "民法・債権",
+      "note": "一方的意思表示により契約を解消すること"
+    },
+    {
+      "ja": "解除権",
+      "en": "right to cancel",
+      "reading": "かいじょけん",
+      "category": "民法・債権",
+      "note": "契約を解除する形成権"
+    },
+    {
+      "ja": "契約",
+      "en": "contract",
+      "reading": "けいやく",
+      "category": "民法・債権",
+      "note": "相対立する複数の意思表示の合致により成立する法律行為"
+    },
+    {
+      "ja": "売買",
+      "en": "sale",
+      "reading": "ばいばい",
+      "category": "民法・債権",
+      "note": "財産権移転と代金支払を約する契約"
+    },
+    {
+      "ja": "賃貸借",
+      "en": "lease",
+      "reading": "ちんたいしゃく",
+      "category": "民法・債権",
+      "note": "目的物の使用収益と賃料支払を約する契約"
+    },
+    {
+      "ja": "請負",
+      "en": "contract for work",
+      "reading": "うけおい",
+      "category": "民法・債権",
+      "note": "仕事の完成と報酬支払を約する契約"
+    },
+    {
+      "ja": "委任",
+      "en": "mandate",
+      "reading": "いにん",
+      "category": "民法・債権",
+      "note": "法律行為の委託に関する契約"
+    },
+    {
+      "ja": "雇用",
+      "en": "employment",
+      "reading": "こよう",
+      "category": "民法・債権",
+      "note": "労働と報酬支払を約する契約"
+    },
+    {
+      "ja": "不法行為",
+      "en": "tort",
+      "reading": "ふほうこうい",
+      "category": "民法・債権",
+      "note": "故意・過失による違法な権利侵害に基づく損害賠償責任（民法709条）"
+    },
+    {
+      "ja": "故意",
+      "en": "intent / willful misconduct",
+      "reading": "こい",
+      "category": "民法・債権",
+      "note": "結果発生を認識・認容して行為する心理状態"
+    },
+    {
+      "ja": "過失",
+      "en": "negligence",
+      "reading": "かしつ",
+      "category": "民法・債権",
+      "note": "通常払うべき注意義務の違反"
+    },
+    {
+      "ja": "重大な過失",
+      "en": "gross negligence",
+      "reading": "じゅうだいなかしつ",
+      "category": "民法・債権",
+      "note": "わずかな注意で容易に予見・回避できたのに怠った著しい注意違反"
+    },
+    {
+      "ja": "悪意",
+      "en": "knowledge / bad faith",
+      "reading": "あくい",
+      "category": "民法・債権",
+      "note": "民法上は一般に「ある事情を知っていること」、会社法429条等では害意・任務懈怠の認識"
+    },
+    {
+      "ja": "善意",
+      "en": "good faith / without knowledge",
+      "reading": "ぜんい",
+      "category": "民法・債権",
+      "note": "ある事情を知らないこと"
+    },
+    {
+      "ja": "損害",
+      "en": "damage / loss",
+      "reading": "そんがい",
+      "category": "民法・債権",
+      "note": "法益に被った不利益"
+    },
+    {
+      "ja": "財産以外の損害",
+      "en": "damage other than that to property / non-pecuniary damage",
+      "reading": "ざいさんいがいのそんがい",
+      "category": "民法・債権",
+      "note": "精神的苦痛等の非財産的損害（民法710条）"
+    },
+    {
+      "ja": "慰謝料",
+      "en": "consolation money / damages for emotional distress",
+      "reading": "いしゃりょう",
+      "category": "民法・債権",
+      "note": "精神的損害に対する賠償金"
+    },
+    {
+      "ja": "被用者",
+      "en": "employee (tort law context)",
+      "reading": "ひようしゃ",
+      "category": "民法・債権",
+      "note": "民法715条の使用者責任において使用される者"
+    },
+    {
+      "ja": "相当の注意",
+      "en": "reasonable care",
+      "reading": "そうとうのちゅうい",
+      "category": "民法・債権",
+      "note": "選任・監督等において要求される客観的注意義務"
+    },
+    {
+      "ja": "求償権",
+      "en": "right to reimbursement / right of indemnification",
+      "reading": "きゅうしょうけん",
+      "category": "民法・債権",
+      "note": "他人のために弁済・賠償した者が本来の負担者に償還を求める権利"
+    },
+    {
+      "ja": "第三者",
+      "en": "third party",
+      "reading": "だいさんしゃ",
+      "category": "民法・債権",
+      "note": "当事者および包括承継人以外の者"
+    },
+    {
+      "ja": "連帯債務",
+      "en": "joint and several obligation",
+      "reading": "れんたいさいむ",
+      "category": "民法・債権",
+      "note": "複数の債務者が各自独立に全部給付義務を負う債務"
+    },
+    {
+      "ja": "保証",
+      "en": "guarantee / suretyship",
+      "reading": "ほしょう",
+      "category": "民法・債権",
+      "note": "主たる債務者が履行しない場合に履行する責任を負うこと"
+    },
+    {
+      "ja": "弁済",
+      "en": "performance / payment",
+      "reading": "べんさい",
+      "category": "民法・債権",
+      "note": "債務の内容を実現して債権を消滅させること"
+    },
+    {
+      "ja": "相殺",
+      "en": "set-off",
+      "reading": "そうさい",
+      "category": "民法・債権",
+      "note": "同種の対立債権を対当額で消滅させること"
+    },
+    {
+      "ja": "譲渡",
+      "en": "assignment / transfer",
+      "reading": "じょうと",
+      "category": "民法・債権",
+      "note": "権利・財産を他人に移転すること"
+    },
+    {
+      "ja": "相続",
+      "en": "inheritance / succession",
+      "reading": "そうぞく",
+      "category": "民法・債権",
+      "note": "死亡による財産上の地位の包括承継"
+    },
+    {
+      "ja": "法人",
+      "en": "juridical person / corporation",
+      "reading": "ほうじん",
+      "category": "民法・債権",
+      "note": "法律により権利能力を付与された組織体"
+    },
+    {
+      "ja": "取引上の社会通念",
+      "en": "common sense in transactions",
+      "reading": "とりひきじょうのしゃかいつうねん",
+      "category": "民法・債権",
+      "note": "民法415条1項ただし書の帰責事由判断基準"
+    },
+    {
+      "ja": "責めに帰することができない事由",
+      "en": "grounds not attributable to (the obligor)",
+      "reading": "せめにきすることができないじゆう",
+      "category": "民法・債権",
+      "note": "免責要件としての無帰責事由"
+    },
+    {
+      "ja": "法律上保護される利益",
+      "en": "legally protected interest",
+      "reading": "ほうりつじょうほごされるりえき",
+      "category": "民法・債権",
+      "note": "民法709条で権利と並び保護される法益"
+    },
+    {
+      "ja": "労働者",
+      "en": "worker",
+      "reading": "ろうどうしゃ",
+      "category": "労働法",
+      "note": "労基法9条：事業に使用され賃金を支払われる者"
+    },
+    {
+      "ja": "使用者",
+      "en": "employer",
+      "reading": "しようしゃ",
+      "category": "労働法",
+      "note": "労基法10条：事業主・経営担当者・事業主のために行為する者"
+    },
+    {
+      "ja": "労働条件",
+      "en": "working conditions",
+      "reading": "ろうどうじょうけん",
+      "category": "労働法",
+      "note": "賃金・労働時間その他の雇用上の待遇"
+    },
+    {
+      "ja": "事業場",
+      "en": "workplace / establishment",
+      "reading": "じぎょうじょう",
+      "category": "労働法",
+      "note": "場所的観念によって把握される事業の単位"
+    },
+    {
+      "ja": "事業主",
+      "en": "business operator",
+      "reading": "じぎょうぬし",
+      "category": "労働法",
+      "note": "事業の経営主体たる個人又は法人"
+    },
+    {
+      "ja": "賃金",
+      "en": "wages",
+      "reading": "ちんぎん",
+      "category": "労働法",
+      "note": "労働の対償として使用者が労働者に支払うすべてのもの"
+    },
+    {
+      "ja": "平均賃金",
+      "en": "average wage",
+      "reading": "へいきんちんぎん",
+      "category": "労働法",
+      "note": "労基法12条で算定される直近3箇月基準の日額賃金"
+    },
+    {
+      "ja": "割増賃金",
+      "en": "extra wages / premium pay",
+      "reading": "わりましちんぎん",
+      "category": "労働法",
+      "note": "時間外・休日・深夜労働に対する法定割増賃金"
+    },
+    {
+      "ja": "労働時間",
+      "en": "working hours",
+      "reading": "ろうどうじかん",
+      "category": "労働法",
+      "note": "使用者の指揮命令下に置かれている時間"
+    },
+    {
+      "ja": "所定労働時間",
+      "en": "scheduled working hours",
+      "reading": "しょていろうどうじかん",
+      "category": "労働法",
+      "note": "就業規則等で定められた通常の労働時間"
+    },
+    {
+      "ja": "休憩時間",
+      "en": "rest periods",
+      "reading": "きゅうけいじかん",
+      "category": "労働法",
+      "note": "労働から完全に解放される時間"
+    },
+    {
+      "ja": "休日",
+      "en": "days off / holidays",
+      "reading": "きゅうじつ",
+      "category": "労働法",
+      "note": "労働契約上労働義務のない日"
+    },
+    {
+      "ja": "時間外労働",
+      "en": "overtime work",
+      "reading": "じかんがいろうどう",
+      "category": "労働法",
+      "note": "法定労働時間（1日8時間・週40時間）を超える労働"
+    },
+    {
+      "ja": "年次有給休暇",
+      "en": "annual paid leave",
+      "reading": "ねんじゆうきゅうきゅうか",
+      "category": "労働法",
+      "note": "労基法39条に基づき付与される有給の休暇"
+    },
+    {
+      "ja": "有給休暇",
+      "en": "paid leave",
+      "reading": "ゆうきゅうきゅうか",
+      "category": "労働法",
+      "note": "賃金が支払われる休暇"
+    },
+    {
+      "ja": "継続勤務",
+      "en": "continuous employment",
+      "reading": "けいぞくきんむ",
+      "category": "労働法",
+      "note": "労働契約の存続期間（実質的継続性で判断）"
+    },
+    {
+      "ja": "全労働日",
+      "en": "total working days",
+      "reading": "ぜんろうどうび",
+      "category": "労働法",
+      "note": "労働義務が課されている日の総数"
+    },
+    {
+      "ja": "出勤",
+      "en": "attendance at work",
+      "reading": "しゅっきん",
+      "category": "労働法",
+      "note": "所定労働日に労務を提供すること"
+    },
+    {
+      "ja": "時季",
+      "en": "period / timing (of leave)",
+      "reading": "じき",
+      "category": "労働法",
+      "note": "年次有給休暇を取得する具体的な日・時期（時季指定権・時季変更権）"
+    },
+    {
+      "ja": "労働組合",
+      "en": "labor union",
+      "reading": "ろうどうくみあい",
+      "category": "労働法",
+      "note": "労働者が自主的に組織する団体"
+    },
+    {
+      "ja": "過半数を代表する者",
+      "en": "person representing a majority of the workers",
+      "reading": "かはんすうをだいひょうするもの",
+      "category": "労働法",
+      "note": "過半数組合がない場合の労使協定締結当事者"
+    },
+    {
+      "ja": "書面による協定",
+      "en": "written agreement (labor-management agreement)",
+      "reading": "しょめんによるきょうてい",
+      "category": "労働法",
+      "note": "36協定等の労使協定"
+    },
+    {
+      "ja": "就業規則",
+      "en": "rules of employment",
+      "reading": "しゅうぎょうきそく",
+      "category": "労働法",
+      "note": "事業場の労働条件・服務規律を統一的に定める規則"
+    },
+    {
+      "ja": "労働契約",
+      "en": "labor contract",
+      "reading": "ろうどうけいやく",
+      "category": "労働法",
+      "note": "労働者と使用者の間の雇用合意"
+    },
+    {
+      "ja": "解雇",
+      "en": "dismissal",
+      "reading": "かいこ",
+      "category": "労働法",
+      "note": "使用者による一方的な労働契約の解約"
+    },
+    {
+      "ja": "育児休業",
+      "en": "childcare leave",
+      "reading": "いくじきゅうぎょう",
+      "category": "労働法",
+      "note": "子の養育のための法定休業"
+    },
+    {
+      "ja": "介護休業",
+      "en": "caregiver leave / family care leave",
+      "reading": "かいごきゅうぎょう",
+      "category": "労働法",
+      "note": "要介護家族の介護のための法定休業"
+    },
+    {
+      "ja": "療養",
+      "en": "medical treatment",
+      "reading": "りょうよう",
+      "category": "労働法",
+      "note": "傷病の治療・回復のための休養"
+    },
+    {
+      "ja": "業務上",
+      "en": "in the course of employment / work-related",
+      "reading": "ぎょうむじょう",
+      "category": "労働法",
+      "note": "業務遂行性・業務起因性が認められる事由"
+    },
+    {
+      "ja": "限度時間",
+      "en": "limit hours (for overtime)",
+      "reading": "げんどじかん",
+      "category": "労働法",
+      "note": "労基法36条4項の上限規制（原則月45時間・年360時間）"
+    },
+    {
+      "ja": "対象期間",
+      "en": "applicable period",
+      "reading": "たいしょうきかん",
+      "category": "労働法",
+      "note": "36協定等で時間外労働を算定する1年間の期間"
+    },
+    {
+      "ja": "基準日",
+      "en": "base date / reference date",
+      "reading": "きじゅんび",
+      "category": "労働法",
+      "note": "年次有給休暇が付与される起算日"
+    },
+    {
+      "ja": "標準報酬月額",
+      "en": "standard monthly remuneration",
+      "reading": "ひょうじゅんほうしゅうげつがく",
+      "category": "労働法",
+      "note": "健康保険法上の報酬区分基準額"
+    },
+    {
+      "ja": "坑内労働",
+      "en": "underground work",
+      "reading": "こうないろうどう",
+      "category": "労働法",
+      "note": "健康上特に有害な業務の代表例"
+    },
+    {
+      "ja": "事業の正常な運営を妨げる",
+      "en": "interferes with the normal operation of the enterprise",
+      "reading": "じぎょうのせいじょうなうんえいをさまたげる",
+      "category": "労働法",
+      "note": "労基法39条5項ただし書の時季変更権要件"
+    },
+    {
+      "ja": "個人情報",
+      "en": "personal information",
+      "reading": "こじんじょうほう",
+      "category": "個人情報・知財",
+      "note": "生存する個人に関する識別可能な情報（個情法2条1項）"
+    },
+    {
+      "ja": "個人データ",
+      "en": "personal data",
+      "reading": "こじんでーた",
+      "category": "個人情報・知財",
+      "note": "個人情報データベース等を構成する個人情報"
+    },
+    {
+      "ja": "保有個人データ",
+      "en": "retained personal data",
+      "reading": "ほゆうこじんでーた",
+      "category": "個人情報・知財",
+      "note": "開示・訂正等の権限を有する個人データ"
+    },
+    {
+      "ja": "個人情報取扱事業者",
+      "en": "personal information handling business operator",
+      "reading": "こじんじょうほうとりあつかいじぎょうしゃ",
+      "category": "個人情報・知財",
+      "note": "個人情報データベース等を事業の用に供している者"
+    },
+    {
+      "ja": "個人識別符号",
+      "en": "individual identification code",
+      "reading": "こじんしきべつふごう",
+      "category": "個人情報・知財",
+      "note": "生体特徴データやマイナンバー等の公的番号（個情法2条2項）"
+    },
+    {
+      "ja": "要配慮個人情報",
+      "en": "special care-required personal information",
+      "reading": "ようはいりょこじんじょうほう",
+      "category": "個人情報・知財",
+      "note": "人種・信条・病歴・犯罪歴等のセンシティブ情報（個情法2条3項）"
+    },
+    {
+      "ja": "仮名加工情報",
+      "en": "pseudonymized personal information",
+      "reading": "かめいかこうじょうほう",
+      "category": "個人情報・知財",
+      "note": "他情報と照合しない限り個人を識別できないよう加工した情報"
+    },
+    {
+      "ja": "仮名加工情報取扱事業者",
+      "en": "pseudonymized personal information handling business operator",
+      "reading": "かめいかこうじょうほうとりあつかいじぎょうしゃ",
+      "category": "個人情報・知財",
+      "note": "仮名加工情報データベース等を事業の用に供する事業者"
+    },
+    {
+      "ja": "匿名加工情報",
+      "en": "anonymized personal information",
+      "reading": "とくめいかこうじょうほう",
+      "category": "個人情報・知財",
+      "note": "個人を識別できず復元も不可能なよう加工した情報"
+    },
+    {
+      "ja": "個人関連情報",
+      "en": "personally referable information",
+      "reading": "こじんかんれんじょうほう",
+      "category": "個人情報・知財",
+      "note": "Cookie ID等、個人情報等に該当しない生存する個人に関する情報"
+    },
+    {
+      "ja": "本人",
+      "en": "identifiable person / data subject",
+      "reading": "ほんにん",
+      "category": "個人情報・知財",
+      "note": "個人情報によって識別される特定の個人"
+    },
+    {
+      "ja": "本人の同意",
+      "en": "consent of the identifiable person",
+      "reading": "ほんにんのどうい",
+      "category": "個人情報・知財",
+      "note": "第三者提供・要配慮個人情報取得等の原則要件"
+    },
+    {
+      "ja": "第三者提供",
+      "en": "provision to a third party",
+      "reading": "だいさんしゃていきょう",
+      "category": "個人情報・知財",
+      "note": "個人データ等を第三者へ提供すること（個情法27条）"
+    },
+    {
+      "ja": "利用目的",
+      "en": "purpose of utilization",
+      "reading": "りようもくてき",
+      "category": "個人情報・知財",
+      "note": "個人情報を取り扱う具体的な目的"
+    },
+    {
+      "ja": "安全管理措置",
+      "en": "security control measures",
+      "reading": "あんぜんかんりそち",
+      "category": "個人情報・知財",
+      "note": "個人データの漏えい・滅失・毀損防止措置（個情法23条）"
+    },
+    {
+      "ja": "漏えい",
+      "en": "leakage / data breach",
+      "reading": "ろうえい",
+      "category": "個人情報・知財",
+      "note": "個人データ等が外部に流出すること"
+    },
+    {
+      "ja": "滅失",
+      "en": "loss / destruction",
+      "reading": "めっしつ",
+      "category": "個人情報・知財",
+      "note": "データが失われること"
+    },
+    {
+      "ja": "毀損",
+      "en": "damage / corruption",
+      "reading": "きそん",
+      "category": "個人情報・知財",
+      "note": "データが破損・改ざんされること"
+    },
+    {
+      "ja": "委託",
+      "en": "entrustment / outsourcing",
+      "reading": "いたく",
+      "category": "個人情報・知財",
+      "note": "個人データ取扱いの外部委託（個情法27条5項1号）"
+    },
+    {
+      "ja": "共同利用",
+      "en": "joint use",
+      "reading": "きょうどうりよう",
+      "category": "個人情報・知財",
+      "note": "特定者間での個人データ共有（個情法27条5項3号）"
+    },
+    {
+      "ja": "学術研究機関",
+      "en": "academic research institution",
+      "reading": "がくじゅつけんきゅうきかん",
+      "category": "個人情報・知財",
+      "note": "大学その他の学術研究を目的とする機関"
+    },
+    {
+      "ja": "個人情報保護委員会",
+      "en": "Personal Information Protection Commission (PPC)",
+      "reading": "こじんじょうほうほごいいんかい",
+      "category": "個人情報・知財",
+      "note": "個人情報保護法を所管する独立行政委員会"
+    },
+    {
+      "ja": "電磁的記録",
+      "en": "electronic or magnetic record",
+      "reading": "でんじてききろく",
+      "category": "個人情報・知財",
+      "note": "電子的方式・磁気的方式等で作られるデジタル記録"
+    },
+    {
+      "ja": "電子計算機",
+      "en": "computer",
+      "reading": "でんしけいさんき",
+      "category": "個人情報・知財",
+      "note": "法令上コンピュータを指す標準用語"
+    },
+    {
+      "ja": "著作物",
+      "en": "work (copyrighted work)",
+      "reading": "ちょさくぶつ",
+      "category": "個人情報・知財",
+      "note": "思想又は感情を創作的に表現したもの"
+    },
+    {
+      "ja": "著作者",
+      "en": "author",
+      "reading": "ちょさくしゃ",
+      "category": "個人情報・知財",
+      "note": "著作物を創作する者"
+    },
+    {
+      "ja": "著作権",
+      "en": "copyright",
+      "reading": "ちょさくけん",
+      "category": "個人情報・知財",
+      "note": "著作物に関する排他的財産権"
+    },
+    {
+      "ja": "著作権者",
+      "en": "copyright owner",
+      "reading": "ちょさくけんしゃ",
+      "category": "個人情報・知財",
+      "note": "著作権を有する者"
+    },
+    {
+      "ja": "隣接する権利",
+      "en": "neighboring rights / related rights",
+      "reading": "りんせつするけんり",
+      "category": "個人情報・知財",
+      "note": "実演家・レコード製作者・放送事業者等の著作隣接権"
+    },
+    {
+      "ja": "実演",
+      "en": "performance",
+      "reading": "じつえん",
+      "category": "個人情報・知財",
+      "note": "著作物を演劇的に演じ、舞い、演奏し、歌唱等すること"
+    },
+    {
+      "ja": "レコード",
+      "en": "phonogram / sound recording",
+      "reading": "れこーど",
+      "category": "個人情報・知財",
+      "note": "音を固定した媒体"
+    },
+    {
+      "ja": "放送",
+      "en": "broadcast",
+      "reading": "ほうそう",
+      "category": "個人情報・知財",
+      "note": "公衆によって同一内容の送信が同時に受信される無線通信"
+    },
+    {
+      "ja": "有線放送",
+      "en": "cablecast",
+      "reading": "ゆうせんほうそう",
+      "category": "個人情報・知財",
+      "note": "有線電気通信による同時受信送信"
+    },
+    {
+      "ja": "複製",
+      "en": "reproduction",
+      "reading": "ふくせい",
+      "category": "個人情報・知財",
+      "note": "有形的に再製すること"
+    },
+    {
+      "ja": "公衆送信",
+      "en": "public transmission",
+      "reading": "こうしゅうそうしん",
+      "category": "個人情報・知財",
+      "note": "公衆によって直接受信されることを目的とした無線・有線送信"
+    },
+    {
+      "ja": "翻案",
+      "en": "adaptation",
+      "reading": "ほんあん",
+      "category": "個人情報・知財",
+      "note": "既存の著作物に依拠し表現上の本質的特徴を維持しつつ新たな創作性を加えること"
+    },
+    {
+      "ja": "引用",
+      "en": "quotation",
+      "reading": "いんよう",
+      "category": "個人情報・知財",
+      "note": "公表された著作物を公正な慣行・正当な範囲内で利用すること（著作権法32条）"
+    },
+    {
+      "ja": "公正な慣行",
+      "en": "fair practice",
+      "reading": "こうせいなかんこう",
+      "category": "個人情報・知財",
+      "note": "著作権法32条の引用要件"
+    },
+    {
+      "ja": "情報解析",
+      "en": "data analysis / information analysis",
+      "reading": "じょうほうかいせき",
+      "category": "個人情報・知財",
+      "note": "大量情報からの抽出・比較・分類等（AI学習の根拠：著作権法30条の4）"
+    },
+    {
+      "ja": "享受",
+      "en": "enjoyment (of thoughts or sentiments)",
+      "reading": "きょうじゅ",
+      "category": "個人情報・知財",
+      "note": "著作物に表現された思想・感情を鑑賞・知得すること"
+    },
+    {
+      "ja": "プログラムの著作物",
+      "en": "work of computer programming",
+      "reading": "ぷろぐらむのちょさくぶつ",
+      "category": "個人情報・知財",
+      "note": "電子計算機に対する指令の組合せとして表現された著作物"
+    },
+    {
+      "ja": "特許権",
+      "en": "patent right",
+      "reading": "とっきょけん",
+      "category": "個人情報・知財",
+      "note": "発明を独占的に実施する産業財産権"
+    },
+    {
+      "ja": "商標権",
+      "en": "trademark right",
+      "reading": "しょうひょうけん",
+      "category": "個人情報・知財",
+      "note": "登録商標を独占使用する権利"
+    },
+    {
+      "ja": "営業秘密",
+      "en": "trade secret",
+      "reading": "えいぎょうひみつ",
+      "category": "個人情報・知財",
+      "note": "秘密管理性・有用性・非公知性を備えた技術・営業情報"
+    },
+    {
+      "ja": "株式会社",
+      "en": "stock company",
+      "reading": "かぶしきがいしゃ",
+      "category": "会社・商法",
+      "note": "会社法上の標準英訳は stock company"
+    },
+    {
+      "ja": "設立",
+      "en": "incorporation / formation",
+      "reading": "せつりつ",
+      "category": "会社・商法",
+      "note": "会社等の法人格を新たに創設すること"
+    },
+    {
+      "ja": "定款",
+      "en": "articles of incorporation",
+      "reading": "ていかん",
+      "category": "会社・商法",
+      "note": "会社の組織・活動に関する根本規則"
+    },
+    {
+      "ja": "株主",
+      "en": "shareholder",
+      "reading": "かぶぬし",
+      "category": "会社・商法",
+      "note": "株式会社の構成員たる社員"
+    },
+    {
+      "ja": "株主総会",
+      "en": "shareholders meeting",
+      "reading": "かぶぬしそうかい",
+      "category": "会社・商法",
+      "note": "株式会社の最高意思決定機関"
+    },
+    {
+      "ja": "株式",
+      "en": "shares",
+      "reading": "かぶしき",
+      "category": "会社・商法",
+      "note": "株式会社における社員たる地位"
+    },
+    {
+      "ja": "新株予約権",
+      "en": "share options",
+      "reading": "しんかぶよやくけん",
+      "category": "会社・商法",
+      "note": "行使により株式の交付を受けられる権利"
+    },
+    {
+      "ja": "社債",
+      "en": "bonds / corporate bonds",
+      "reading": "しゃさい",
+      "category": "会社・商法",
+      "note": "会社が割当てにより発生する金銭債権"
+    },
+    {
+      "ja": "取締役",
+      "en": "director",
+      "reading": "とりしまりやく",
+      "category": "会社・商法",
+      "note": "株式会社の業務執行の意思決定・執行を担う役員"
+    },
+    {
+      "ja": "取締役会",
+      "en": "board of directors",
+      "reading": "とりしまりやくかい",
+      "category": "会社・商法",
+      "note": "全ての取締役で組織する合議体"
+    },
+    {
+      "ja": "代表取締役",
+      "en": "representative director",
+      "reading": "だいひょうとりしまりやく",
+      "category": "会社・商法",
+      "note": "株式会社を代表し業務を執行する取締役"
+    },
+    {
+      "ja": "執行役",
+      "en": "executive officer",
+      "reading": "しっこうやく",
+      "category": "会社・商法",
+      "note": "指名委員会等設置会社の業務執行機関"
+    },
+    {
+      "ja": "監査役",
+      "en": "company auditor",
+      "reading": "かんさやく",
+      "category": "会社・商法",
+      "note": "取締役の職務執行を監査する機関"
+    },
+    {
+      "ja": "監査等委員",
+      "en": "audit and supervisory committee member",
+      "reading": "かんさとういいん",
+      "category": "会社・商法",
+      "note": "監査等委員会設置会社の監査担当取締役"
+    },
+    {
+      "ja": "監査委員",
+      "en": "audit committee member",
+      "reading": "かんさいいん",
+      "category": "会社・商法",
+      "note": "指名委員会等設置会社の監査委員会構成員"
+    },
+    {
+      "ja": "会計参与",
+      "en": "accounting advisor",
+      "reading": "かいけいさんよ",
+      "category": "会社・商法",
+      "note": "取締役と共同して計算書類を作成する機関"
+    },
+    {
+      "ja": "会計監査人",
+      "en": "financial auditor",
+      "reading": "かいけいかんさにん",
+      "category": "会社・商法",
+      "note": "公認会計士又は監査法人による計算書類の監査機関"
+    },
+    {
+      "ja": "役員等",
+      "en": "officers, etc.",
+      "reading": "やくいんとう",
+      "category": "会社・商法",
+      "note": "取締役・会計参与・監査役・執行役・会計監査人（会社法423条・429条）"
+    },
+    {
+      "ja": "計算書類",
+      "en": "financial statements",
+      "reading": "けいさんしょるい",
+      "category": "会社・商法",
+      "note": "貸借対照表・損益計算書・株主資本等変動計算書・個別注記表"
+    },
+    {
+      "ja": "事業報告",
+      "en": "business report",
+      "reading": "じぎょうほうこく",
+      "category": "会社・商法",
+      "note": "株式会社の事業状況に関する報告書"
+    },
+    {
+      "ja": "附属明細書",
+      "en": "annexed detailed statements",
+      "reading": "ふぞくめいさいしょ",
+      "category": "会社・商法",
+      "note": "計算書類・事業報告の重要事項を補足する書類"
+    },
+    {
+      "ja": "臨時計算書類",
+      "en": "provisional financial statements",
+      "reading": "りんじけいさんしょるい",
+      "category": "会社・商法",
+      "note": "事業年度途中の臨時決算日に作成する計算書類"
+    },
+    {
+      "ja": "監査報告",
+      "en": "audit report",
+      "reading": "かんさほうこく",
+      "category": "会社・商法",
+      "note": "監査役等が作成する監査結果報告"
+    },
+    {
+      "ja": "会計監査報告",
+      "en": "financial audit report",
+      "reading": "かいけいかんさほうこく",
+      "category": "会社・商法",
+      "note": "会計監査人が作成する監査報告"
+    },
+    {
+      "ja": "合併",
+      "en": "merger",
+      "reading": "がっぺい",
+      "category": "会社・商法",
+      "note": "複数の会社が契約により1社に統合する組織再編"
+    },
+    {
+      "ja": "登記",
+      "en": "registration (commercial / real property)",
+      "reading": "とうき",
+      "category": "会社・商法",
+      "note": "法定事項を登記簿に記録して公示する制度"
+    },
+    {
+      "ja": "公告",
+      "en": "public notice",
+      "reading": "こうこく",
+      "category": "会社・商法",
+      "note": "官報・日刊紙・電子公告等により広く知らせること"
+    },
+    {
+      "ja": "虚偽の記載",
+      "en": "false statement / false entry",
+      "reading": "きょぎのきさい",
+      "category": "会社・商法",
+      "note": "事実と異なる内容を書面に記載すること"
+    },
+    {
+      "ja": "虚偽の登記",
+      "en": "false registration",
+      "reading": "きょぎのとうき",
+      "category": "会社・商法",
+      "note": "事実に反する内容の登記を行うこと"
+    },
+    {
+      "ja": "虚偽の公告",
+      "en": "false public notice",
+      "reading": "きょぎのこうこく",
+      "category": "会社・商法",
+      "note": "事実に反する内容の公告を行うこと"
+    },
+    {
+      "ja": "配当",
+      "en": "dividend",
+      "reading": "はいとう",
+      "category": "会社・商法",
+      "note": "剰余金の株主への分配"
+    },
+    {
+      "ja": "解散",
+      "en": "dissolution",
+      "reading": "かいさん",
+      "category": "会社・商法",
+      "note": "法人の営業活動を終了し清算手続へ移行する事由"
+    },
+    {
+      "ja": "清算",
+      "en": "liquidation",
+      "reading": "せいさん",
+      "category": "会社・商法",
+      "note": "解散後の残余財産処理手続"
+    },
+    {
+      "ja": "有価証券",
+      "en": "securities",
+      "reading": "ゆうかしょうけん",
+      "category": "会社・商法",
+      "note": "財産権を表章する証券・電子的権利"
+    },
+    {
+      "ja": "私的独占",
+      "en": "private monopolization",
+      "reading": "してきどくせん",
+      "category": "会社・商法",
+      "note": "他事業者の事業活動を排除・支配し競争を実質的に制限する行為"
+    },
+    {
+      "ja": "原告",
+      "en": "plaintiff",
+      "reading": "げんこく",
+      "category": "訴訟・手続",
+      "note": "民事訴訟を提起した当事者"
+    },
+    {
+      "ja": "被告",
+      "en": "defendant",
+      "reading": "ひこく",
+      "category": "訴訟・手続",
+      "note": "訴えを提起された相手方当事者"
+    },
+    {
+      "ja": "控訴",
+      "en": "appeal to the court of second instance",
+      "reading": "こうそ",
+      "category": "訴訟・手続",
+      "note": "第一審終局判決に対する不服申立て"
+    },
+    {
+      "ja": "上告",
+      "en": "final appeal",
+      "reading": "じょうこく",
+      "category": "訴訟・手続",
+      "note": "控訴審判決に対する最高裁等への不服申立て"
+    },
+    {
+      "ja": "判決",
+      "en": "judgment",
+      "reading": "はんけつ",
+      "category": "訴訟・手続",
+      "note": "口頭弁論を経て言い渡される裁判所の主要判断"
+    },
+    {
+      "ja": "決定",
+      "en": "order / ruling",
+      "reading": "けってい",
+      "category": "訴訟・手続",
+      "note": "必ずしも口頭弁論を要しない裁判形式"
+    },
+    {
+      "ja": "主文",
+      "en": "main text (of a judgment)",
+      "reading": "しゅぶん",
+      "category": "訴訟・手続",
+      "note": "判決の結論部分"
+    },
+    {
+      "ja": "証明",
+      "en": "proof",
+      "reading": "しょうめい",
+      "category": "訴訟・手続",
+      "note": "裁判官に確信を抱かせる立証活動"
+    },
+    {
+      "ja": "証拠",
+      "en": "evidence",
+      "reading": "しょうこ",
+      "category": "訴訟・手続",
+      "note": "事実認定の根拠となる資料"
+    },
+    {
+      "ja": "証人",
+      "en": "witness",
+      "reading": "しょうにん",
+      "category": "訴訟・手続",
+      "note": "自己の経験した事実を供述する第三者"
+    },
+    {
+      "ja": "和解",
+      "en": "settlement",
+      "reading": "わかい",
+      "category": "訴訟・手続",
+      "note": "当事者の互譲により紛争を終了させる合意"
+    },
+    {
+      "ja": "調停",
+      "en": "conciliation / mediation",
+      "reading": "ちょうてい",
+      "category": "訴訟・手続",
+      "note": "調停委員会等の仲介による合意形成手続"
+    },
+    {
+      "ja": "仲裁",
+      "en": "arbitration",
+      "reading": "ちゅうさい",
+      "category": "訴訟・手続",
+      "note": "仲裁人の判断に服する旨の合意に基づく紛争解決"
+    },
+    {
+      "ja": "強制執行",
+      "en": "compulsory execution",
+      "reading": "きょうせいしっこう",
+      "category": "訴訟・手続",
+      "note": "債務名義に基づく国家権力による権利実現"
+    },
+    {
+      "ja": "仮処分",
+      "en": "provisional disposition",
+      "reading": "かりしょぶん",
+      "category": "訴訟・手続",
+      "note": "金銭債権以外の権利保全のための仮の措置"
+    },
+    {
+      "ja": "管轄",
+      "en": "jurisdiction",
+      "reading": "かんかつ",
+      "category": "訴訟・手続",
+      "note": "どの裁判所が事件を担当するかという事務配分"
+    },
+    {
+      "ja": "最高裁判所",
+      "en": "Supreme Court",
+      "reading": "さいこうさいばんしょ",
+      "category": "訴訟・手続",
+      "note": "日本の最上級裁判所"
+    },
+    {
+      "ja": "高等裁判所",
+      "en": "High Court",
+      "reading": "こうとうさいばんしょ",
+      "category": "訴訟・手続",
+      "note": "主として控訴事件を扱う上級裁判所"
+    },
+    {
+      "ja": "地方裁判所",
+      "en": "District Court",
+      "reading": "ちほうさいばんしょ",
+      "category": "訴訟・手続",
+      "note": "原則的第一審裁判所"
+    },
+    {
+      "ja": "破産",
+      "en": "bankruptcy",
+      "reading": "はさん",
+      "category": "訴訟・手続",
+      "note": "支払不能債務者の総財産を換価配当する清算型倒産手続"
+    },
+    {
+      "ja": "公訴",
+      "en": "prosecution",
+      "reading": "こうそ",
+      "category": "訴訟・手続",
+      "note": "検察官が裁判所に審判を求める訴訟行為"
+    },
+    {
+      "ja": "弁護人",
+      "en": "defense counsel",
+      "reading": "べんごにん",
+      "category": "訴訟・手続",
+      "note": "被疑者・被告人の正当な利益を擁護する者"
+    },
+    {
+      "ja": "検察官",
+      "en": "public prosecutor",
+      "reading": "けんさつかん",
+      "category": "訴訟・手続",
+      "note": "公訴提起・捜査等を担う国家機関"
+    },
+    {
+      "ja": "児童",
+      "en": "children",
+      "reading": "じどう",
+      "category": "憲法・公法",
+      "note": "憲法27条3項・労働基準法上の年少者・子ども"
+    },
+    {
+      "ja": "酷使",
+      "en": "exploitation",
+      "reading": "こくし",
+      "category": "憲法・公法",
+      "note": "憲法27条3項「児童は、これを酷使してはならない」"
+    },
+    {
+      "ja": "人たるに値する生活",
+      "en": "a life worthy of a human being",
+      "reading": "ひとたるにあたいするせいかつ",
+      "category": "労働法",
+      "note": "労働基準法1条1項の基本理念"
+    },
+    {
+      "ja": "文化的所産",
+      "en": "cultural products",
+      "reading": "ぶんかてきしょさん",
+      "category": "個人情報・知財",
+      "note": "著作権法1条における著作物等の総称"
+    },
+    {
+      "ja": "著作者等の権利",
+      "en": "rights of authors and the rights neighboring thereon",
+      "reading": "ちょさくしゃとうのけんり",
+      "category": "個人情報・知財",
+      "note": "著作権法1条の保護対象"
+    },
+    {
+      "ja": "周知目的資料",
+      "en": "publicity materials (of public organs)",
+      "reading": "しゅうちもくてきしりょう",
+      "category": "個人情報・知財",
+      "note": "著作権法32条2項の国等の広報・調査資料"
+    }
+  ],
+  "law_titles_en": {
+    "constitution/1946": "The Constitution of Japan",
+    "act/1896/089": "Civil Code",
+    "act/1899/048": "Commercial Code",
+    "act/1907/045": "Penal Code",
+    "act/1947/049": "Labor Standards Act",
+    "act/1947/054": "Act on Prohibition of Private Monopolization and Maintenance of Fair Trade (Antimonopoly Act)",
+    "act/1947/067": "Local Autonomy Act",
+    "act/1948/025": "Financial Instruments and Exchange Act",
+    "act/1948/120": "National Public Service Act",
+    "act/1948/131": "Code of Criminal Procedure",
+    "act/1949/174": "Labor Union Act",
+    "act/1950/201": "Building Standards Act",
+    "act/1959/121": "Patent Act",
+    "act/1959/123": "Utility Model Act",
+    "act/1959/125": "Design Act",
+    "act/1959/127": "Trademark Act",
+    "act/1960/105": "Road Traffic Act",
+    "act/1962/139": "Administrative Case Litigation Act",
+    "act/1962/160": "Administrative Complaint Review Act",
+    "act/1965/033": "Income Tax Act",
+    "act/1965/034": "Corporation Tax Act",
+    "act/1970/048": "Copyright Act",
+    "act/1972/057": "Industrial Safety and Health Act",
+    "act/1976/057": "Act on Specified Commercial Transactions",
+    "act/1979/004": "Civil Execution Act",
+    "act/1981/059": "Banking Act",
+    "act/1985/088": "Act on Securing the Proper Operation of Worker Dispatching Businesses and Protecting Dispatched Workers",
+    "act/1988/108": "Consumption Tax Act",
+    "act/1989/091": "Civil Provisional Remedies Act",
+    "act/1991/076": "Act on Childcare Leave, Caregiver Leave, and Other Measures for the Welfare of Workers Caring for Children or Other Family Members",
+    "act/1991/090": "Act on Land and Building Leases",
+    "act/1993/047": "Unfair Competition Prevention Act",
+    "act/1993/088": "Administrative Procedure Act",
+    "act/1994/085": "Product Liability Act",
+    "act/1995/105": "Insurance Business Act",
+    "act/1996/109": "Code of Civil Procedure",
+    "act/1999/042": "Act on Access to Information Held by Administrative Organs",
+    "act/1999/128": "Act on Prohibition of Unauthorized Computer Access",
+    "act/1999/225": "Civil Rehabilitation Act",
+    "act/2000/061": "Consumer Contract Act",
+    "act/2001/137": "Act on the Limitation of Liability for Damages of Specified Telecommunications Service Providers",
+    "act/2002/154": "Corporate Reorganization Act",
+    "act/2003/057": "Act on the Protection of Personal Information (APPI)",
+    "act/2004/075": "Bankruptcy Act",
+    "act/2005/086": "Companies Act",
+    "act/2006/108": "Trust Act",
+    "act/2007/128": "Labor Contracts Act",
+    "act/2009/059": "Payment Services Act",
+    "act/2013/027": "Act on the Use of Numbers to Identify a Specific Individual in Administrative Procedures (My Number Act)",
+    "act/2014/068": "Administrative Complaint Review Act (2014)",
+    "act/2015/066": "Act on the Development of Related Legislation Following the Enactment of the Peace and Security Legislation",
+    "act/2020/038": "Act on Improving Transparency and Fairness of Digital Platforms",
+    "act/1922/070": "Health Insurance Act",
+    "act/1947/050": "Industrial Accident Compensation Insurance Act",
+    "act/1974/116": "Employment Insurance Act"
+  },
+  "translations": {
+    "constitution/1946/art-001.md": {
+      "article_num_en": "Article 1",
+      "caption_en": "Status of the Emperor; Popular Sovereignty",
+      "source": "Official English Translation of the Constitution of Japan (Prime Minister's Office)",
+      "by_para": {
+        "1": "Article 1. The Emperor shall be the symbol of the State and of the unity of the People, deriving his position from the will of the people with whom resides sovereign power."
+      },
+      "lines": [
+        "Article 1. The Emperor shall be the symbol of the State and of the unity of the People, deriving his position from the will of the people with whom resides sovereign power."
+      ]
+    },
+    "constitution/1946/art-009.md": {
+      "article_num_en": "Article 9",
+      "caption_en": "Renunciation of War",
+      "source": "Official English Translation of the Constitution of Japan (Prime Minister's Office)",
+      "by_para": {
+        "1": "Article 9. Aspiring sincerely to an international peace based on justice and order, the Japanese people forever renounce war as a sovereign right of the nation and the threat or use of force as means of settling international disputes.",
+        "2": "In order to accomplish the aim of the preceding paragraph, land, sea, and air forces, as well as other war potential, will never be maintained. The right of belligerency of the state will not be recognized."
+      },
+      "lines": [
+        "Article 9. Aspiring sincerely to an international peace based on justice and order, the Japanese people forever renounce war as a sovereign right of the nation and the threat or use of force as means of settling international disputes.",
+        "In order to accomplish the aim of the preceding paragraph, land, sea, and air forces, as well as other war potential, will never be maintained. The right of belligerency of the state will not be recognized."
+      ]
+    },
+    "constitution/1946/art-013.md": {
+      "article_num_en": "Article 13",
+      "caption_en": "Respect for Individuals; Right to Life, Liberty, and the Pursuit of Happiness",
+      "source": "Official English Translation of the Constitution of Japan (Prime Minister's Office)",
+      "by_para": {
+        "1": "Article 13. All of the people shall be respected as individuals. Their right to life, liberty, and the pursuit of happiness shall, to the extent that it does not interfere with the public welfare, be the supreme consideration in legislation and in other governmental affairs."
+      },
+      "lines": [
+        "Article 13. All of the people shall be respected as individuals. Their right to life, liberty, and the pursuit of happiness shall, to the extent that it does not interfere with the public welfare, be the supreme consideration in legislation and in other governmental affairs."
+      ]
+    },
+    "constitution/1946/art-014.md": {
+      "article_num_en": "Article 14",
+      "caption_en": "Equality under the Law",
+      "source": "Official English Translation of the Constitution of Japan (Prime Minister's Office)",
+      "by_para": {
+        "1": "Article 14. All of the people are equal under the law and there shall be no discrimination in political, economic or social relations because of race, creed, sex, social status or family origin.",
+        "2": "Peers and peerage shall not be recognized.",
+        "3": "No privilege shall accompany any award of honor, decoration or any distinction, nor shall any such award be valid beyond the lifetime of the individual who now holds or hereafter may receive it."
+      },
+      "lines": [
+        "Article 14. All of the people are equal under the law and there shall be no discrimination in political, economic or social relations because of race, creed, sex, social status or family origin.",
+        "Peers and peerage shall not be recognized.",
+        "No privilege shall accompany any award of honor, decoration or any distinction, nor shall any such award be valid beyond the lifetime of the individual who now holds or hereafter may receive it."
+      ]
+    },
+    "constitution/1946/art-021.md": {
+      "article_num_en": "Article 21",
+      "caption_en": "Freedom of Assembly, Association, Speech, and Expression; Prohibition of Censorship",
+      "source": "Official English Translation of the Constitution of Japan (Prime Minister's Office)",
+      "by_para": {
+        "1": "Article 21. Freedom of assembly and association as well as speech, press and all other forms of expression are guaranteed.",
+        "2": "No censorship shall be maintained, nor shall the secrecy of any means of communication be violated."
+      },
+      "lines": [
+        "Article 21. Freedom of assembly and association as well as speech, press and all other forms of expression are guaranteed.",
+        "No censorship shall be maintained, nor shall the secrecy of any means of communication be violated."
+      ]
+    },
+    "constitution/1946/art-025.md": {
+      "article_num_en": "Article 25",
+      "caption_en": "Right to Maintain Minimum Standards of Living",
+      "source": "Official English Translation of the Constitution of Japan (Prime Minister's Office)",
+      "by_para": {
+        "1": "Article 25. All people shall have the right to maintain the minimum standards of wholesome and cultured living.",
+        "2": "In all spheres of life, the State shall use its endeavors for the promotion and extension of social welfare and security, and of public health."
+      },
+      "lines": [
+        "Article 25. All people shall have the right to maintain the minimum standards of wholesome and cultured living.",
+        "In all spheres of life, the State shall use its endeavors for the promotion and extension of social welfare and security, and of public health."
+      ]
+    },
+    "constitution/1946/art-027.md": {
+      "article_num_en": "Article 27",
+      "caption_en": "Right and Obligation to Work; Prohibition of Child Exploitation",
+      "source": "Official English Translation of the Constitution of Japan (Prime Minister's Office)",
+      "by_para": {
+        "1": "Article 27. All people shall have the right and the obligation to work.",
+        "2": "Standards for wages, hours, rest and other working conditions shall be fixed by law.",
+        "3": "Children shall not be exploited."
+      },
+      "lines": [
+        "Article 27. All people shall have the right and the obligation to work.",
+        "Standards for wages, hours, rest and other working conditions shall be fixed by law.",
+        "Children shall not be exploited."
+      ]
+    },
+    "constitution/1946/art-028.md": {
+      "article_num_en": "Article 28",
+      "caption_en": "Rights of Workers to Organize and Bargain Collectively",
+      "source": "Official English Translation of the Constitution of Japan (Prime Minister's Office)",
+      "by_para": {
+        "1": "Article 28. The right of workers to organize and to bargain and act collectively is guaranteed."
+      },
+      "lines": [
+        "Article 28. The right of workers to organize and to bargain and act collectively is guaranteed."
+      ]
+    },
+    "constitution/1946/art-029.md": {
+      "article_num_en": "Article 29",
+      "caption_en": "Property Rights",
+      "source": "Official English Translation of the Constitution of Japan (Prime Minister's Office)",
+      "by_para": {
+        "1": "Article 29. The right to own or to hold property is inviolable.",
+        "2": "Property rights shall be defined by law, in conformity with the public welfare.",
+        "3": "Private property may be taken for public use upon just compensation therefor."
+      },
+      "lines": [
+        "Article 29. The right to own or to hold property is inviolable.",
+        "Property rights shall be defined by law, in conformity with the public welfare.",
+        "Private property may be taken for public use upon just compensation therefor."
+      ]
+    },
+    "constitution/1946/art-031.md": {
+      "article_num_en": "Article 31",
+      "caption_en": "Due Process of Law",
+      "source": "Official English Translation of the Constitution of Japan (Prime Minister's Office)",
+      "by_para": {
+        "1": "Article 31. No person shall be deprived of life or liberty, nor shall any other criminal penalty be imposed, except according to procedure established by law."
+      },
+      "lines": [
+        "Article 31. No person shall be deprived of life or liberty, nor shall any other criminal penalty be imposed, except according to procedure established by law."
+      ]
+    },
+    "act/1896/089/art-001.md": {
+      "article_num_en": "Article 1",
+      "caption_en": "Fundamental Principles",
+      "source": "Japanese Law Translation (MOJ) — Civil Code",
+      "by_para": {
+        "1": "Article 1 (1) Private rights must conform to the public welfare.",
+        "2": "(2) The exercise of rights and performance of duties must be done in good faith.",
+        "3": "(3) No abuse of rights is permitted."
+      },
+      "lines": [
+        "Article 1 (1) Private rights must conform to the public welfare.",
+        "(2) The exercise of rights and performance of duties must be done in good faith.",
+        "(3) No abuse of rights is permitted."
+      ]
+    },
+    "act/1896/089/art-090.md": {
+      "article_num_en": "Article 90",
+      "caption_en": "Public Policy",
+      "source": "Japanese Law Translation (MOJ) — Civil Code",
+      "by_para": {
+        "1": "Article 90. A juridical act that is contrary to public policy is void."
+      },
+      "lines": [
+        "Article 90. A juridical act that is contrary to public policy is void."
+      ]
+    },
+    "act/1896/089/art-415.md": {
+      "article_num_en": "Article 415",
+      "caption_en": "Claim for Damages Due to Default",
+      "source": "Japanese Law Translation (MOJ) — Civil Code (2017 Amendment)",
+      "by_para": {
+        "1": "Article 415 (1) If an obligor fails to perform consistent with the purpose of the obligation or the performance of an obligation is impossible, the obligee may claim compensation for loss or damage arising from the failure; provided, however, that this does not apply if the failure to perform the obligation is due to grounds not attributable to the obligor in light of the contract or other sources of obligation and the common sense in the transaction.",
+        "2": "(2) If the obligee is entitled to claim compensation for loss or damage pursuant to the provisions of the preceding paragraph, the obligee may claim compensation for loss or damage in lieu of the performance of the obligation in the following cases:"
+      },
+      "lines": [
+        "Article 415 (1) If an obligor fails to perform consistent with the purpose of the obligation or the performance of an obligation is impossible, the obligee may claim compensation for loss or damage arising from the failure; provided, however, that this does not apply if the failure to perform the obligation is due to grounds not attributable to the obligor in light of the contract or other sources of obligation and the common sense in the transaction.",
+        "(2) If the obligee is entitled to claim compensation for loss or damage pursuant to the provisions of the preceding paragraph, the obligee may claim compensation for loss or damage in lieu of the performance of the obligation in the following cases:",
+        "(i) the performance of the obligation is impossible;",
+        "(ii) the obligor manifests the intention to refuse to perform the obligation unequivocally; or",
+        "(iii) the obligation has arisen from a contract, and the contract is cancelled or the right to cancel the contract due to default has arisen."
+      ]
+    },
+    "act/1896/089/art-709.md": {
+      "article_num_en": "Article 709",
+      "caption_en": "Damages in Torts",
+      "source": "Japanese Law Translation (MOJ) — Civil Code",
+      "by_para": {
+        "1": "Article 709. A person that has intentionally or negligently infringed the rights or legally protected interests of another person is liable to compensate for damage resulting in consequence."
+      },
+      "lines": [
+        "Article 709. A person that has intentionally or negligently infringed the rights or legally protected interests of another person is liable to compensate for damage resulting in consequence."
+      ]
+    },
+    "act/1896/089/art-710.md": {
+      "article_num_en": "Article 710",
+      "caption_en": "Compensation for Damage Other Than Property",
+      "source": "Japanese Law Translation (MOJ) — Civil Code",
+      "by_para": {
+        "1": "Article 710. A person liable for damages pursuant to the provisions of the preceding Article must also compensate for damage other than that to property, regardless of whether that person infringed the body, liberty, or reputation of another person or infringed the property rights of another person."
+      },
+      "lines": [
+        "Article 710. A person liable for damages pursuant to the provisions of the preceding Article must also compensate for damage other than that to property, regardless of whether that person infringed the body, liberty, or reputation of another person or infringed the property rights of another person."
+      ]
+    },
+    "act/1896/089/art-715.md": {
+      "article_num_en": "Article 715",
+      "caption_en": "Liability of Employers",
+      "source": "Japanese Law Translation (MOJ) — Civil Code",
+      "by_para": {
+        "1": "Article 715 (1) A person that employs another person for a business is liable for damage inflicted on a third party by the employee with respect to the execution of that business; provided, however, that this does not apply if the employer exercised reasonable care in appointing the employee or in supervising the business, or if the damage could not have been avoided even if the employer had exercised reasonable care.",
+        "2": "(2) A person that supervises a business on behalf of an employer also assumes the liability set forth in the preceding paragraph.",
+        "3": "(3) The provisions of the preceding two paragraphs do not preclude the employer or supervisor from exercising their right to reimbursement against the employee."
+      },
+      "lines": [
+        "Article 715 (1) A person that employs another person for a business is liable for damage inflicted on a third party by the employee with respect to the execution of that business; provided, however, that this does not apply if the employer exercised reasonable care in appointing the employee or in supervising the business, or if the damage could not have been avoided even if the employer had exercised reasonable care.",
+        "(2) A person that supervises a business on behalf of an employer also assumes the liability set forth in the preceding paragraph.",
+        "(3) The provisions of the preceding two paragraphs do not preclude the employer or supervisor from exercising their right to reimbursement against the employee."
+      ]
+    },
+    "act/1947/049/art-001.md": {
+      "article_num_en": "Article 1",
+      "caption_en": "Principle of Working Conditions",
+      "source": "Japanese Law Translation (MOJ) — Labor Standards Act",
+      "by_para": {
+        "1": "Article 1 (1) Working conditions must be those which should meet the needs of workers who live lives worthy of human beings.",
+        "2": "(2) The standards for working conditions fixed by this Act are minimum standards. Accordingly, parties to labor relations must not reduce working conditions with these standards as an excuse and, instead, should endeavor to raise the working conditions."
+      },
+      "lines": [
+        "Article 1 (1) Working conditions must be those which should meet the needs of workers who live lives worthy of human beings.",
+        "(2) The standards for working conditions fixed by this Act are minimum standards. Accordingly, parties to labor relations must not reduce working conditions with these standards as an excuse and, instead, should endeavor to raise the working conditions."
+      ]
+    },
+    "act/1947/049/art-009.md": {
+      "article_num_en": "Article 9",
+      "caption_en": "Definition (Worker)",
+      "source": "Japanese Law Translation (MOJ) — Labor Standards Act",
+      "by_para": {
+        "1": "Article 9. In this Act, \"worker\" means one who is employed at a business or office (hereinafter referred to as \"business\") and receives wages therefrom, without regard to the kind of occupation."
+      },
+      "lines": [
+        "Article 9. In this Act, \"worker\" means one who is employed at a business or office (hereinafter referred to as \"business\") and receives wages therefrom, without regard to the kind of occupation."
+      ]
+    },
+    "act/1947/049/art-010.md": {
+      "article_num_en": "Article 10",
+      "caption_en": "Definition (Employer)",
+      "source": "Japanese Law Translation (MOJ) — Labor Standards Act",
+      "by_para": {
+        "1": "Article 10. In this Act, \"employer\" means the business operator or manager of the business or any other person who acts on behalf of the business operator in matters concerning the workers of the business."
+      },
+      "lines": [
+        "Article 10. In this Act, \"employer\" means the business operator or manager of the business or any other person who acts on behalf of the business operator in matters concerning the workers of the business."
+      ]
+    },
+    "act/1947/049/art-032.md": {
+      "article_num_en": "Article 32",
+      "caption_en": "Working Hours",
+      "source": "Japanese Law Translation (MOJ) — Labor Standards Act",
+      "by_para": {
+        "1": "Article 32 (1) An employer must not have a worker work more than 40 hours per week, excluding rest periods.",
+        "2": "(2) An employer must not have a worker work more than 8 hours per day for each day of the week, excluding rest periods."
+      },
+      "lines": [
+        "Article 32 (1) An employer must not have a worker work more than 40 hours per week, excluding rest periods.",
+        "(2) An employer must not have a worker work more than 8 hours per day for each day of the week, excluding rest periods."
+      ]
+    },
+    "act/1947/049/art-036.md": {
+      "article_num_en": "Article 36",
+      "caption_en": "Overtime Work and Work on Days Off",
+      "source": "Japanese Law Translation (MOJ) — Labor Standards Act",
+      "by_para": {
+        "1": "Article 36 (1) If an employer has entered into a written agreement with a labor union organized by a majority of the workers at the workplace (where such a union exists), or with a person representing a majority of the workers (where no such union exists), and has notified the administrative authority of such agreement pursuant to Order of the Ministry of Health, Labour and Welfare, the employer may, notwithstanding the provisions on working hours in Articles 32 through 32-5 or Article 40 or on days off in the preceding Article, extend the working hours or have workers work on days off in accordance with the provisions of said agreement.",
+        "2": "(2) The agreement set forth in the preceding paragraph shall stipulate the following matters:",
+        "3": "(3) The hours by which working hours may be extended under item (iv) of the preceding paragraph shall be limited to hours not exceeding the limit hours, within the range of overtime work normally foreseeable taking into account the workload at the workplace, overtime trends, and other circumstances.",
+        "4": "(4) The limit hours referred to in the preceding paragraph shall be 45 hours per month and 360 hours per year (or 42 hours per month and 320 hours per year where workers work under Article 32-4 with an applicable period exceeding three months).",
+        "5": "(5) In addition to the matters listed in each item of paragraph (2), the agreement in paragraph (1) may stipulate, where it is temporarily necessary to have workers work beyond the limit hours in paragraph (3) due to a substantial unforeseeable increase in workload at the workplace, the hours for extending working hours and working on days off per month (limited to less than 100 hours including hours agreed under paragraph (2), item (iv)) and the hours for extending working hours per year (limited to not exceeding 720 hours). In this case, the agreement must also specify the number of months (limited to six months per year) in which overtime may exceed 45 hours per month (or 42 hours under the variable working hours scheme).",
+        "6": "(6) Even where an employer extends working hours or has workers work on days off pursuant to an agreement under paragraph (1), the employer must satisfy the following requirements for the respective hours:",
+        "7": "(7) To ensure appropriate overtime work and work on days off, the Minister of Health, Labour and Welfare may establish guidelines concerning matters to be noted in paragraph (1) agreements, extra wage rates, and other necessary matters, taking into account workers' health and welfare and overtime trends.",
+        "8": "(8) The employer and the labor union or majority representative entering into an agreement under paragraph (1) must ensure that the contents of the agreement conform to the guidelines set forth in the preceding paragraph.",
+        "9": "(9) The administrative authority may provide necessary advice and guidance regarding the guidelines under paragraph (7) to the employer and the labor union or majority representative entering into an agreement under paragraph (1).",
+        "10": "(10) In providing the advice and guidance under the preceding paragraph, special consideration must be given to ensuring the health of workers.",
+        "11": "(11) The provisions of paragraphs (3) through (5) and paragraph (6) (limited to items (ii) and (iii)) do not apply to work pertaining to research and development of new technologies, products, or services."
+      },
+      "lines": [
+        "Article 36 (1) If an employer has entered into a written agreement with a labor union organized by a majority of the workers at the workplace (where such a union exists), or with a person representing a majority of the workers (where no such union exists), and has notified the administrative authority of such agreement pursuant to Order of the Ministry of Health, Labour and Welfare, the employer may, notwithstanding the provisions on working hours in Articles 32 through 32-5 or Article 40 or on days off in the preceding Article, extend the working hours or have workers work on days off in accordance with the provisions of said agreement.",
+        "(2) The agreement set forth in the preceding paragraph shall stipulate the following matters:",
+        "(i) the scope of workers whose working hours may be extended or who may be required to work on days off pursuant to this Article;",
+        "(ii) the applicable period (meaning the period during which working hours may be extended or work on days off may be required under this Article, limited to one year);",
+        "(iii) the circumstances under which working hours may be extended or work on days off may be required;",
+        "(iv) the hours by which working hours may be extended or the number of days off on which work may be required for each period of one day, one month, and one year within the applicable period;",
+        "(v) matters prescribed by Order of the Ministry of Health, Labour and Welfare as necessary to ensure proper overtime work and work on days off.",
+        "(3) The hours by which working hours may be extended under item (iv) of the preceding paragraph shall be limited to hours not exceeding the limit hours, within the range of overtime work normally foreseeable taking into account the workload at the workplace, overtime trends, and other circumstances.",
+        "(4) The limit hours referred to in the preceding paragraph shall be 45 hours per month and 360 hours per year (or 42 hours per month and 320 hours per year where workers work under Article 32-4 with an applicable period exceeding three months).",
+        "(5) In addition to the matters listed in each item of paragraph (2), the agreement in paragraph (1) may stipulate, where it is temporarily necessary to have workers work beyond the limit hours in paragraph (3) due to a substantial unforeseeable increase in workload at the workplace, the hours for extending working hours and working on days off per month (limited to less than 100 hours including hours agreed under paragraph (2), item (iv)) and the hours for extending working hours per year (limited to not exceeding 720 hours). In this case, the agreement must also specify the number of months (limited to six months per year) in which overtime may exceed 45 hours per month (or 42 hours under the variable working hours scheme).",
+        "(6) Even where an employer extends working hours or has workers work on days off pursuant to an agreement under paragraph (1), the employer must satisfy the following requirements for the respective hours:",
+        "(i) for underground work or other work particularly harmful to health prescribed by Order of MHLW: overtime per day must not exceed 2 hours;",
+        "(ii) total hours of overtime work and work on days off in a single month: must be less than 100 hours;",
+        "(iii) monthly average hours of overtime work and work on days off over any consecutive 2-, 3-, 4-, 5-, or 6-month period: must not exceed 80 hours.",
+        "(7) To ensure appropriate overtime work and work on days off, the Minister of Health, Labour and Welfare may establish guidelines concerning matters to be noted in paragraph (1) agreements, extra wage rates, and other necessary matters, taking into account workers' health and welfare and overtime trends.",
+        "(8) The employer and the labor union or majority representative entering into an agreement under paragraph (1) must ensure that the contents of the agreement conform to the guidelines set forth in the preceding paragraph.",
+        "(9) The administrative authority may provide necessary advice and guidance regarding the guidelines under paragraph (7) to the employer and the labor union or majority representative entering into an agreement under paragraph (1).",
+        "(10) In providing the advice and guidance under the preceding paragraph, special consideration must be given to ensuring the health of workers.",
+        "(11) The provisions of paragraphs (3) through (5) and paragraph (6) (limited to items (ii) and (iii)) do not apply to work pertaining to research and development of new technologies, products, or services."
+      ]
+    },
+    "act/1947/049/art-039.md": {
+      "article_num_en": "Article 39",
+      "caption_en": "Annual Paid Leave",
+      "source": "Japanese Law Translation (MOJ) — Labor Standards Act",
+      "by_para": {
+        "1": "Article 39 (1) An employer must grant annual paid leave of 10 working days, either consecutively or separately, to workers who have been employed continuously for 6 months calculated from the day of their hiring and who have reported for work on at least 80 percent of the total working days.",
+        "2": "(2) For workers who have been employed continuously for at least one year and 6 months, an employer must grant annual paid leave calculated by adding, for each additional year of continuous employment reckoned from the day 6 months after hiring (\"6-month anniversary date\"), the number of working days set forth in the right column of the following table corresponding to the years of continuous service in the left column, to the days under the preceding paragraph; provided, however, that if a worker's attendance rate in the preceding 1-year period is below 80 percent of total working days, the employer is not required to grant paid leave for the following year.",
+        "3": "(3) Notwithstanding the preceding two paragraphs, for part-time workers listed below (excluding those whose scheduled weekly working hours meet or exceed the hours prescribed by Order of MHLW), the number of paid leave days shall be the days prescribed by Order of MHLW proportionally based on the ratio of their scheduled working days to those of ordinary workers:",
+        "4": "(4) If an employer has entered into a written agreement with the majority labor union or majority representative stipulating the following matters, and an eligible worker requests hourly paid leave, the employer may grant paid leave by the hour up to the number of days stipulated in item (ii):",
+        "5": "(5) An employer must grant the paid leave under each of the preceding paragraphs during the period requested by the worker; provided, however, that if granting the leave in the requested period interferes with the normal operation of the enterprise, the employer may grant the leave in another period.",
+        "6": "(6) Where an employer has entered into a written agreement with the majority labor union or majority representative specifying the period for granting paid leave under paragraphs (1) through (3), the employer may, notwithstanding the preceding paragraph, grant the portion of paid leave exceeding 5 days in accordance with said agreement.",
+        "7": "(7) For workers entitled to 10 or more working days of annual paid leave under paragraphs (1) through (3), the employer must grant 5 days of such leave within one year from the base date by designating the period for each worker; provided, however, that if leave is granted ahead of the base date, designation must be made pursuant to Order of MHLW.",
+        "8": "(8) Notwithstanding the preceding paragraph, where paid leave under paragraphs (1) through (3) has been granted pursuant to paragraph (5) or (6), the employer is not required to designate the period for the number of days so granted (capped at 5 days).",
+        "9": "(9) For the period or hours of paid leave under paragraphs (1) through (4), the employer must pay the average wage, the normal wage payable for scheduled working hours, or an amount calculated based thereon pursuant to Order of MHLW as specified in the rules of employment; provided, however, that where a written labor-management agreement provides for paying 1/30th of the standard monthly remuneration under Article 40, paragraph (1) of the Health Insurance Act (rounded to the nearest 10 yen), such agreement shall govern.",
+        "10": "(10) For the purposes of paragraphs (1) and (2), a worker shall be deemed to have reported for work during periods of absence for medical treatment of a work-related injury or illness, periods of statutory childcare leave or caregiver leave, and periods of maternity leave under Article 65."
+      },
+      "lines": [
+        "Article 39 (1) An employer must grant annual paid leave of 10 working days, either consecutively or separately, to workers who have been employed continuously for 6 months calculated from the day of their hiring and who have reported for work on at least 80 percent of the total working days.",
+        "(2) For workers who have been employed continuously for at least one year and 6 months, an employer must grant annual paid leave calculated by adding, for each additional year of continuous employment reckoned from the day 6 months after hiring (\"6-month anniversary date\"), the number of working days set forth in the right column of the following table corresponding to the years of continuous service in the left column, to the days under the preceding paragraph; provided, however, that if a worker's attendance rate in the preceding 1-year period is below 80 percent of total working days, the employer is not required to grant paid leave for the following year.",
+        "| Years of continuous service from 6-month anniversary date | Additional working days |",
+        "| 1 year | 1 working day |",
+        "| 2 years | 2 working days |",
+        "| 3 years | 4 working days |",
+        "| 4 years | 6 working days |",
+        "| 5 years | 8 working days |",
+        "| 6 years or more | 10 working days |",
+        "(3) Notwithstanding the preceding two paragraphs, for part-time workers listed below (excluding those whose scheduled weekly working hours meet or exceed the hours prescribed by Order of MHLW), the number of paid leave days shall be the days prescribed by Order of MHLW proportionally based on the ratio of their scheduled working days to those of ordinary workers:",
+        "(i) workers whose scheduled weekly working days are at or below the number prescribed by Order of MHLW as substantially fewer than those of ordinary workers;",
+        "(ii) for workers whose scheduled working days are fixed on a basis other than weekly, workers whose scheduled annual working days are at or below the number prescribed by Order of MHLW.",
+        "(4) If an employer has entered into a written agreement with the majority labor union or majority representative stipulating the following matters, and an eligible worker requests hourly paid leave, the employer may grant paid leave by the hour up to the number of days stipulated in item (ii):",
+        "(i) the scope of workers who may be granted paid leave by the hour;",
+        "(ii) the number of paid leave days that may be granted by the hour (limited to 5 days or fewer);",
+        "(iii) other matters prescribed by Order of the Ministry of Health, Labour and Welfare.",
+        "(5) An employer must grant the paid leave under each of the preceding paragraphs during the period requested by the worker; provided, however, that if granting the leave in the requested period interferes with the normal operation of the enterprise, the employer may grant the leave in another period.",
+        "(6) Where an employer has entered into a written agreement with the majority labor union or majority representative specifying the period for granting paid leave under paragraphs (1) through (3), the employer may, notwithstanding the preceding paragraph, grant the portion of paid leave exceeding 5 days in accordance with said agreement.",
+        "(7) For workers entitled to 10 or more working days of annual paid leave under paragraphs (1) through (3), the employer must grant 5 days of such leave within one year from the base date by designating the period for each worker; provided, however, that if leave is granted ahead of the base date, designation must be made pursuant to Order of MHLW.",
+        "(8) Notwithstanding the preceding paragraph, where paid leave under paragraphs (1) through (3) has been granted pursuant to paragraph (5) or (6), the employer is not required to designate the period for the number of days so granted (capped at 5 days).",
+        "(9) For the period or hours of paid leave under paragraphs (1) through (4), the employer must pay the average wage, the normal wage payable for scheduled working hours, or an amount calculated based thereon pursuant to Order of MHLW as specified in the rules of employment; provided, however, that where a written labor-management agreement provides for paying 1/30th of the standard monthly remuneration under Article 40, paragraph (1) of the Health Insurance Act (rounded to the nearest 10 yen), such agreement shall govern.",
+        "(10) For the purposes of paragraphs (1) and (2), a worker shall be deemed to have reported for work during periods of absence for medical treatment of a work-related injury or illness, periods of statutory childcare leave or caregiver leave, and periods of maternity leave under Article 65."
+      ]
+    },
+    "act/2003/057/art-001.md": {
+      "article_num_en": "Article 1",
+      "caption_en": "Purpose",
+      "source": "Japanese Law Translation (MOJ / PPC) — Act on the Protection of Personal Information",
+      "by_para": {
+        "1": "Article 1. The purpose of this Act is, in view of the remarkable expansion in the use of personal information with the advancement of a digital society, to protect an individual's rights and interests while considering the utility of personal information—including that proper and effective utilization contributes to the creation of new industries and the realization of a vibrant economic society and an enriched quality of life—by prescribing basic principles and basic policy matters for the proper handling of personal information, clarifying the responsibilities of the State and local governments, establishing obligations to be observed by business operators and administrative organs handling personal information in accordance with their characteristics, and establishing the Personal Information Protection Commission to ensure proper and smooth administration."
+      },
+      "lines": [
+        "Article 1. The purpose of this Act is, in view of the remarkable expansion in the use of personal information with the advancement of a digital society, to protect an individual's rights and interests while considering the utility of personal information—including that proper and effective utilization contributes to the creation of new industries and the realization of a vibrant economic society and an enriched quality of life—by prescribing basic principles and basic policy matters for the proper handling of personal information, clarifying the responsibilities of the State and local governments, establishing obligations to be observed by business operators and administrative organs handling personal information in accordance with their characteristics, and establishing the Personal Information Protection Commission to ensure proper and smooth administration."
+      ]
+    },
+    "act/2003/057/art-002.md": {
+      "article_num_en": "Article 2",
+      "caption_en": "Definitions",
+      "source": "Japanese Law Translation (MOJ / PPC) — Act on the Protection of Personal Information",
+      "by_para": {
+        "1": "Article 2 (1) \"Personal information\" in this Act means information relating to a living individual which falls under any of the following items:",
+        "2": "(2) \"Individual identification code\" in this Act means any character, letter, number, symbol, or other code falling under any of the following items, as prescribed by Cabinet Order:",
+        "3": "(3) \"Special care-required personal information\" in this Act means personal information comprising a principal's race, creed, social status, medical history, criminal record, fact of having suffered damage by a crime, or other descriptions prescribed by Cabinet Order as requiring special care in handling so as not to cause unfair discrimination, prejudice, or other disadvantages to the principal.",
+        "4": "(4) \"Identifiable person\" (or \"principal\") in relation to personal information in this Act means a specific individual identifiable by personal information.",
+        "5": "(5) \"Pseudonymized personal information\" in this Act means information relating to an individual that can be prepared in a way that makes it impossible to identify a specific individual unless collated with other information, by taking the actions prescribed in each item according to the classification of personal information:",
+        "6": "(6) \"Anonymized personal information\" in this Act means information relating to an individual that can be produced from processing personal information so that neither a specific individual can be identified nor the personal information can be restored, by taking the actions prescribed in each item:",
+        "7": "(7) \"Personally referable information\" in this Act means information relating to a living individual which does not fall under any of personal information, pseudonymized personal information, or anonymized personal information.",
+        "8": "(8) \"Administrative organ\" in this Act means any of the following organs:",
+        "9": "(9) \"Incorporated administrative agency, etc.\" in this Act means an incorporated administrative agency under Article 2, paragraph (1) of the Act on General Rules for Incorporated Administrative Agencies and the corporations listed in Appended Table 1.",
+        "10": "(10) \"Local incorporated administrative agency\" in this Act means a local incorporated administrative agency under Article 2, paragraph (1) of the Local Incorporated Administrative Agency Act.",
+        "11": "(11) \"Administrative organs, etc.\" in this Act means the following organs:"
+      },
+      "lines": [
+        "Article 2 (1) \"Personal information\" in this Act means information relating to a living individual which falls under any of the following items:",
+        "(i) information containing a name, date of birth, or other descriptions (meaning any matter stated, recorded, or expressed in a document, drawing, or electronic/magnetic record, or by voice, motion, or other methods, excluding individual identification codes) whereby a specific individual can be identified (including information which can be readily collated with other information and thereby identify a specific individual);",
+        "(ii) information containing an individual identification code.",
+        "(2) \"Individual identification code\" in this Act means any character, letter, number, symbol, or other code falling under any of the following items, as prescribed by Cabinet Order:",
+        "(i) codes converted from a part of a specific individual's bodily features for use in a computer, whereby that specific individual can be identified;",
+        "(ii) codes assigned in connection with the use of services or purchase of goods by an individual, or stated/recorded on cards or other documents issued to an individual, assigned uniquely to each user, purchaser, or recipient so as to identify that specific individual.",
+        "(3) \"Special care-required personal information\" in this Act means personal information comprising a principal's race, creed, social status, medical history, criminal record, fact of having suffered damage by a crime, or other descriptions prescribed by Cabinet Order as requiring special care in handling so as not to cause unfair discrimination, prejudice, or other disadvantages to the principal.",
+        "(4) \"Identifiable person\" (or \"principal\") in relation to personal information in this Act means a specific individual identifiable by personal information.",
+        "(5) \"Pseudonymized personal information\" in this Act means information relating to an individual that can be prepared in a way that makes it impossible to identify a specific individual unless collated with other information, by taking the actions prescribed in each item according to the classification of personal information:",
+        "(i) personal information under paragraph (1), item (i): deleting part of the descriptions contained therein (including replacing them with other descriptions by a method without regularity enabling restoration);",
+        "(ii) personal information under paragraph (1), item (ii): deleting all individual identification codes contained therein (including replacing them by a method without regularity enabling restoration).",
+        "(6) \"Anonymized personal information\" in this Act means information relating to an individual that can be produced from processing personal information so that neither a specific individual can be identified nor the personal information can be restored, by taking the actions prescribed in each item:",
+        "(i) personal information under paragraph (1), item (i): deleting part of the descriptions contained therein (including replacing them by a method without regularity enabling restoration);",
+        "(ii) personal information under paragraph (1), item (ii): deleting all individual identification codes contained therein (including replacing them by a method without regularity enabling restoration).",
+        "(7) \"Personally referable information\" in this Act means information relating to a living individual which does not fall under any of personal information, pseudonymized personal information, or anonymized personal information.",
+        "(8) \"Administrative organ\" in this Act means any of the following organs:",
+        "(i) organs established within the Cabinet pursuant to law (excluding the Cabinet Office and the Disaster Management Agency) and organs under the jurisdiction of the Cabinet;",
+        "(ii) the Cabinet Office, the Imperial Household Agency, and organs prescribed in Article 49, paragraphs (1) and (2) of the Act for Establishment of the Cabinet Office;",
+        "(iii) the Disaster Management Agency (excluding organs specified by Cabinet Order under item (vi));",
+        "(iv) organs prescribed in Article 3, paragraph (2) of the National Government Organization Act;",
+        "(v) organs specified by Cabinet Order under Articles 39, 40, 55, and 56 of the Act for Establishment of the Cabinet Office and the Imperial Household Agency Act;",
+        "(vi) institutions specified by Cabinet Order under Article 15 of the Disaster Management Agency Establishment Act;",
+        "(vii) institutions and extraordinary organs specified by Cabinet Order under Articles 8-2 and 8-3 of the National Government Organization Act;",
+        "(viii) the Board of Audit.",
+        "(9) \"Incorporated administrative agency, etc.\" in this Act means an incorporated administrative agency under Article 2, paragraph (1) of the Act on General Rules for Incorporated Administrative Agencies and the corporations listed in Appended Table 1.",
+        "(10) \"Local incorporated administrative agency\" in this Act means a local incorporated administrative agency under Article 2, paragraph (1) of the Local Incorporated Administrative Agency Act.",
+        "(11) \"Administrative organs, etc.\" in this Act means the following organs:",
+        "(i) administrative organs;",
+        "(ii) organs of local governments (excluding assemblies);",
+        "(iii) incorporated administrative agencies, etc. (excluding corporations listed in Appended Table 2);",
+        "(iv) local incorporated administrative agencies (excluding specified operations under Article 21 of the Local Incorporated Administrative Agency Act)."
+      ]
+    },
+    "act/2003/057/art-027.md": {
+      "article_num_en": "Article 27",
+      "caption_en": "Restrictions on Provision to a Third Party",
+      "source": "Japanese Law Translation (MOJ / PPC) — Act on the Protection of Personal Information",
+      "by_para": {
+        "1": "Article 27 (1) A personal information handling business operator must not provide personal data to a third party without obtaining the prior consent of the identifiable person, except in the following cases:",
+        "2": "(2) Notwithstanding the preceding paragraph, a personal information handling business operator may provide personal data to a third party under an opt-out procedure if it agrees to cease third-party provision upon request of the identifiable person, notifies the person or makes readily accessible the matters below pursuant to PPC Rules, and notifies the Personal Information Protection Commission in advance; provided, however, that this does not apply to special care-required personal information, unlawfully acquired personal data, or personal data provided via opt-out by another operator:",
+        "3": "(3) A personal information handling business operator must notify the identifiable person (or make readily accessible) and notify the PPC without delay upon any change in item (i) or cessation of opt-out provision, and in advance when intending to change items (iii) through (v), (vii), or (viii) of the preceding paragraph.",
+        "4": "(4) Upon receiving a notification under paragraph (2) or the preceding paragraph, the Personal Information Protection Commission must publicly announce the notified matters pursuant to PPC Rules.",
+        "5": "(5) In the following cases, a person receiving the personal data is deemed not to be a third party for the purposes of each of the preceding paragraphs:",
+        "6": "(6) A personal information handling business operator must notify the identifiable person (or make readily accessible) without delay upon a change in the name, address, or representative of the responsible administrator under item (iii) of the preceding paragraph, and in advance when intending to change the purpose of utilization or the responsible administrator."
+      },
+      "lines": [
+        "Article 27 (1) A personal information handling business operator must not provide personal data to a third party without obtaining the prior consent of the identifiable person, except in the following cases:",
+        "(i) cases based on laws and regulations;",
+        "(ii) cases in which there is a need to protect a human life, body, or fortune, and when it is difficult to obtain the consent of the identifiable person;",
+        "(iii) cases in which there is a special need to enhance public hygiene or promote fostering healthy children, and when it is difficult to obtain the consent of the identifiable person;",
+        "(iv) cases in which there is a need to cooperate with a state organ, a local government, or an entrusted person in performing statutory affairs, and obtaining consent is likely to impede the performance of those affairs;",
+        "(v) cases where the business operator is an academic research institution and providing the personal data is unavoidable for publishing or teaching academic research results (excluding where it is likely to unjustly infringe individual rights and interests);",
+        "(vi) cases where the business operator is an academic research institution and needs to provide the personal data for joint academic research with the third party (excluding where it is likely to unjustly infringe individual rights and interests);",
+        "(vii) cases where the third party is an academic research institution and needs to handle the personal data for academic research purposes (excluding where it is likely to unjustly infringe individual rights and interests).",
+        "(2) Notwithstanding the preceding paragraph, a personal information handling business operator may provide personal data to a third party under an opt-out procedure if it agrees to cease third-party provision upon request of the identifiable person, notifies the person or makes readily accessible the matters below pursuant to PPC Rules, and notifies the Personal Information Protection Commission in advance; provided, however, that this does not apply to special care-required personal information, unlawfully acquired personal data, or personal data provided via opt-out by another operator:",
+        "(i) name and address of the business operator providing data to a third party, and for a corporation, the name of its representative;",
+        "(ii) that provision to a third party is the purpose of utilization;",
+        "(iii) the items of personal data to be provided to a third party;",
+        "(iv) the method of acquiring the personal data to be provided to a third party;",
+        "(v) the method of provision to a third party;",
+        "(vi) that the operator will cease providing the personal data to a third party upon request of the identifiable person;",
+        "(vii) the method for receiving requests from the identifiable person;",
+        "(viii) other matters prescribed by PPC Rules as necessary to protect individual rights and interests.",
+        "(3) A personal information handling business operator must notify the identifiable person (or make readily accessible) and notify the PPC without delay upon any change in item (i) or cessation of opt-out provision, and in advance when intending to change items (iii) through (v), (vii), or (viii) of the preceding paragraph.",
+        "(4) Upon receiving a notification under paragraph (2) or the preceding paragraph, the Personal Information Protection Commission must publicly announce the notified matters pursuant to PPC Rules.",
+        "(5) In the following cases, a person receiving the personal data is deemed not to be a third party for the purposes of each of the preceding paragraphs:",
+        "(i) where personal data is provided in connection with entrusting all or part of the handling of personal data within the scope necessary to achieve the purpose of utilization;",
+        "(ii) where personal data is provided in connection with the succession of business due to a merger or other reasons;",
+        "(iii) where personal data is jointly used with specified persons, provided that the fact of joint use, items of data, scope of joint users, purposes of utilization, and the name, address, and representative of the responsible administrator are notified to the identifiable person or made readily accessible in advance.",
+        "(6) A personal information handling business operator must notify the identifiable person (or make readily accessible) without delay upon a change in the name, address, or representative of the responsible administrator under item (iii) of the preceding paragraph, and in advance when intending to change the purpose of utilization or the responsible administrator."
+      ]
+    },
+    "act/2003/057/art-042.md": {
+      "article_num_en": "Article 42",
+      "caption_en": "Restrictions on Provision of Pseudonymized Personal Information to a Third Party, etc.",
+      "source": "Japanese Law Translation (MOJ / PPC) — Act on the Protection of Personal Information",
+      "by_para": {
+        "1": "Article 42 (1) A pseudonymized personal information handling business operator must not provide pseudonymized personal information (excluding that constituting personal information; the same applies in the following two paragraphs) to a third party, except in cases based on laws and regulations.",
+        "2": "(2) The provisions of Article 27, paragraphs (5) and (6) apply mutatis mutandis to a person receiving pseudonymized personal information. In such case, \"each of the preceding paragraphs\" in paragraph (5) is replaced with \"Article 42, paragraph (1)\", \"personal information handling business operator\" in item (i) and paragraph (6) is replaced with \"pseudonymized personal information handling business operator\", and \"notify the identifiable person or make readily accessible\" is replaced with \"publicly announce\".",
+        "3": "(3) The provisions of Articles 23 through 25, Article 40, and paragraphs (7) and (8) of the preceding Article apply mutatis mutandis to the handling of pseudonymized personal information by a pseudonymized personal information handling business operator. In such case, \"leakage, loss, or damage\" in Article 23 is replaced with \"leakage\", and \"in order to\" in paragraph (7) of the preceding Article is replaced with \"in order to acquire deleted information, etc. or\"."
+      },
+      "lines": [
+        "Article 42 (1) A pseudonymized personal information handling business operator must not provide pseudonymized personal information (excluding that constituting personal information; the same applies in the following two paragraphs) to a third party, except in cases based on laws and regulations.",
+        "(2) The provisions of Article 27, paragraphs (5) and (6) apply mutatis mutandis to a person receiving pseudonymized personal information. In such case, \"each of the preceding paragraphs\" in paragraph (5) is replaced with \"Article 42, paragraph (1)\", \"personal information handling business operator\" in item (i) and paragraph (6) is replaced with \"pseudonymized personal information handling business operator\", and \"notify the identifiable person or make readily accessible\" is replaced with \"publicly announce\".",
+        "(3) The provisions of Articles 23 through 25, Article 40, and paragraphs (7) and (8) of the preceding Article apply mutatis mutandis to the handling of pseudonymized personal information by a pseudonymized personal information handling business operator. In such case, \"leakage, loss, or damage\" in Article 23 is replaced with \"leakage\", and \"in order to\" in paragraph (7) of the preceding Article is replaced with \"in order to acquire deleted information, etc. or\"."
+      ]
+    },
+    "act/2005/086/art-001.md": {
+      "article_num_en": "Article 1",
+      "caption_en": "Purpose / Scope",
+      "source": "Japanese Law Translation (MOJ) — Companies Act",
+      "by_para": {
+        "1": "Article 1. The incorporation, organization, operation, and management of companies are governed by the provisions of this Act, except as otherwise provided by other laws."
+      },
+      "lines": [
+        "Article 1. The incorporation, organization, operation, and management of companies are governed by the provisions of this Act, except as otherwise provided by other laws."
+      ]
+    },
+    "act/2005/086/art-429.md": {
+      "article_num_en": "Article 429",
+      "caption_en": "Liability of Officers, etc. for Damages to Third Parties",
+      "source": "Japanese Law Translation (MOJ) — Companies Act",
+      "by_para": {
+        "1": "Article 429 (1) If officers, etc. act in bad faith or with gross negligence in performing their duties, those officers, etc. are liable to compensate for damage arising therefrom to a third party.",
+        "2": "(2) The preceding paragraph also applies when a person listed in each of the following items commits the act specified in the relevant item; provided, however, that this does not apply if that person proves that they did not fail to exercise due care in committing the act:"
+      },
+      "lines": [
+        "Article 429 (1) If officers, etc. act in bad faith or with gross negligence in performing their duties, those officers, etc. are liable to compensate for damage arising therefrom to a third party.",
+        "(2) The preceding paragraph also applies when a person listed in each of the following items commits the act specified in the relevant item; provided, however, that this does not apply if that person proves that they did not fail to exercise due care in committing the act:",
+        "(i) a director or executive officer — the following acts:",
+        "(a) making a false notification of material matters required when soliciting subscribers for shares, share options, bonds, or bonds with share options, or making a false statement or record in explanatory materials regarding the business or other matters of the stock company used for such solicitation;",
+        "(b) making a false statement or record of material matters to be stated or recorded in financial statements, business reports, their annexed detailed statements, or provisional financial statements;",
+        "(c) making a false registration;",
+        "(d) giving a false public notice (including measures prescribed in Article 440, paragraph (3));",
+        "(ii) an accounting advisor — making a false statement or record of material matters to be stated or recorded in financial statements and their annexed detailed statements, provisional financial statements, or accounting advisor reports;",
+        "(iii) a company auditor, audit and supervisory committee member, or audit committee member — making a false statement or record of material matters to be stated or recorded in an audit report;",
+        "(iv) a financial auditor — making a false statement or record of material matters to be stated or recorded in a financial audit report."
+      ]
+    },
+    "act/1970/048/art-001.md": {
+      "article_num_en": "Article 1",
+      "caption_en": "Purpose",
+      "source": "Japanese Law Translation (MOJ) — Copyright Act",
+      "by_para": {
+        "1": "Article 1. The purpose of this Act is to provide for the rights of authors and the rights neighboring thereon with respect to works as well as performances, phonograms, broadcasts, and cablecasts, and to secure the protection of the rights of authors and other right holders while having regard to a fair exploitation of these cultural products, thereby contributing to the development of culture."
+      },
+      "lines": [
+        "Article 1. The purpose of this Act is to provide for the rights of authors and the rights neighboring thereon with respect to works as well as performances, phonograms, broadcasts, and cablecasts, and to secure the protection of the rights of authors and other right holders while having regard to a fair exploitation of these cultural products, thereby contributing to the development of culture."
+      ]
+    },
+    "act/1970/048/art-030-4.md": {
+      "article_num_en": "Article 30-4",
+      "caption_en": "Exploitation Not for Enjoying the Thoughts or Sentiments Expressed in a Work",
+      "source": "Japanese Law Translation (MOJ) — Copyright Act (2018 Amendment)",
+      "by_para": {
+        "1": "Article 30-4. It is permissible to exploit a work, in any way and to the extent considered necessary, in any of the following cases, or in any other case where it is not a person's purpose to personally enjoy or cause another person to enjoy the thoughts or sentiments expressed in that work; provided, however, that this does not apply if the action would unreasonably prejudice the interests of the copyright owner in light of the nature or purpose of the work or the circumstances of its exploitation:"
+      },
+      "lines": [
+        "Article 30-4. It is permissible to exploit a work, in any way and to the extent considered necessary, in any of the following cases, or in any other case where it is not a person's purpose to personally enjoy or cause another person to enjoy the thoughts or sentiments expressed in that work; provided, however, that this does not apply if the action would unreasonably prejudice the interests of the copyright owner in light of the nature or purpose of the work or the circumstances of its exploitation:",
+        "(i) if it is done for use in testing to develop or put into practical use technology that is connected with the recording of sounds or visuals of a work or other such exploitation;",
+        "(ii) if it is done for use in data analysis (meaning the extraction, comparison, classification, or other statistical analysis of the constituent language, sounds, images, or other elemental data from a large number of works or a large volume of other such data; the same applies in Article 47-5, paragraph (1), item (ii));",
+        "(iii) in addition to the cases set forth in the preceding two items, if it is done for use in the course of computer data processing or otherwise exploited in a way that does not involve what is expressed in the work being perceived by the human senses (for works of computer programming, such exploitation excludes the execution of the work on a computer)."
+      ]
+    },
+    "act/1970/048/art-032.md": {
+      "article_num_en": "Article 32",
+      "caption_en": "Quotation",
+      "source": "Japanese Law Translation (MOJ) — Copyright Act",
+      "by_para": {
+        "1": "Article 32 (1) It is permissible to quote from and thereby exploit a work that has been made public. In such a case, the quotation must be compatible with fair practice and be made to the extent justified by the purpose of the quotation, such as news reporting, critique, or research.",
+        "2": "(2) Publicity materials, investigative and statistical data, reports, and other works of a similar nature prepared by state or local government organs for the purpose of informing the general public may be reproduced in newspapers, magazines, or other publications as explanatory material; provided, however, that this does not apply if there is an indication prohibiting such reproduction."
+      },
+      "lines": [
+        "Article 32 (1) It is permissible to quote from and thereby exploit a work that has been made public. In such a case, the quotation must be compatible with fair practice and be made to the extent justified by the purpose of the quotation, such as news reporting, critique, or research.",
+        "(2) Publicity materials, investigative and statistical data, reports, and other works of a similar nature prepared by state or local government organs for the purpose of informing the general public may be reproduced in newspapers, magazines, or other publications as explanatory material; provided, however, that this does not apply if there is an indication prohibiting such reproduction."
+      ]
+    }
+  }
+}
